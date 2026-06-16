@@ -1,0 +1,16 @@
+# Environment — never commit secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+
+# Generated data — reproducible from scripts
+data/
+
+# IDE
+.vscode/
+.idea/
