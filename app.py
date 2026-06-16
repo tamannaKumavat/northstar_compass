@@ -1,5 +1,5 @@
 """
-NorthStar Project Health Dashboard — Enhanced
+Northstar Compass Project Health Dashboard — Enhanced
 Main Streamlit application with A/B comparison, drift simulation, and improved UX.
 """
 
@@ -14,7 +14,7 @@ from source import config
 from source.feedback import save_feedback_entry, get_feedback_summary
 
 st.set_page_config(
-    page_title="NorthStar Project Health",
+    page_title="Northstar Compass Project Health",
     page_icon="🏗️",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -64,7 +64,7 @@ def load_log_entries():
 
 
 #  Sidebar 
-st.sidebar.title("🏗️ NorthStar")
+st.sidebar.title("🏗️ Northstar Compass")
 st.sidebar.caption("Project Health Intelligence")
 
 page = st.sidebar.radio(
