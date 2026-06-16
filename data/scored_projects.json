@@ -1,0 +1,4808 @@
+[
+  {
+    "project": {
+      "id": "NIG-EU-017",
+      "name": "Milan Airport Terminal",
+      "region": "Europe",
+      "city": "Milan",
+      "project_type": "Airport Terminal",
+      "phase": "Mid Construction",
+      "currency": "EUR",
+      "fx_to_usd": 1.08,
+      "budget_local": 154200000.0,
+      "actual_spend_local": 96860000.0,
+      "budget_forecast_local": 196140000.0,
+      "schedule_planned_end": "2028-05-16",
+      "schedule_variance_days": 17,
+      "schedule_variance_reported_as": "percentage",
+      "change_orders_this_quarter": 6,
+      "change_order_total_value_local": 13577000.0,
+      "safety_incidents_this_quarter": 5,
+      "resource_planned_headcount": 211,
+      "resource_actual_headcount": 151,
+      "subcontractor_payment_delay_avg_days": 13,
+      "rfi_count_this_quarter": 28,
+      "rfi_avg_response_days": 4,
+      "weather_delay_days_this_quarter": 10,
+      "permit_status": "On Track",
+      "pm_status_narrative": "Weather delays have consumed all remaining float and we are now on the critical path with no buffer. Any further disruption will push the completion date. I've prepared a recovery schedule but it requires weekend work which has cost and labor relations implications.",
+      "risk_register_entries": [
+        "Design coordination gaps between structural and MEP -- unresolved for 3 weeks",
+        "Client relationship deteriorating -- escalation calls now weekly",
+        "Client decision pending on Phase 2 scope -- may affect procurement timeline"
+      ],
+      "reporting_cadence": "bi-weekly",
+      "days_since_last_update": 5,
+      "start_date": "2025-11-12",
+      "health_category": "clearly_troubled",
+      "ground_truth_score": 2,
+      "historical_scores": [
+        1,
+        1
+      ],
+      "regional_benchmarks": {
+        "acceptable_budget_variance": 0.08,
+        "acceptable_schedule_variance_days": 15,
+        "safety_incident_rate_per_quarter": 1.0,
+        "change_order_rate_per_quarter": 1.5,
+        "rfi_response_days": 4
+      }
+    },
+    "assessment": {
+      "health_score": 3,
+      "rule_score": 1,
+      "ai_score": 4,
+      "score_delta": 3,
+      "scoring_method": "hybrid",
+      "computed_metrics": {
+        "budget_variance_pct": 0.272,
+        "resource_utilization": 0.7156,
+        "budget_usd": 166536000.0,
+        "forecast_usd": 211831000.0
+      },
+      "rule_risk_level": "red",
+      "rule_confidence": "high",
+      "rule_escalation": "portfolio_review",
+      "rule_trend": "stable",
+      "rule_factors": {
+        "budget": {
+          "score": 6.5,
+          "status": "severe",
+          "value": 0.272,
+          "threshold": 0.08,
+          "deduction": 3.5,
+          "detail": "Budget variance +27.2% vs Europe threshold +/-8%"
+        },
+        "schedule": {
+          "score": 8.5,
+          "status": "warning",
+          "value": 17,
+          "threshold": 15,
+          "deduction": 1.5,
+          "detail": "Schedule variance 17 days vs Europe threshold 15 days"
+        },
+        "safety": {
+          "score": 7.5,
+          "status": "critical",
+          "value": 5,
+          "threshold": 1.0,
+          "deduction": 2.5,
+          "detail": "5 incidents vs Europe benchmark 1.0/quarter"
+        },
+        "payment_delay": {
+          "score": 8.5,
+          "status": "warning",
+          "value": 13,
+          "deduction": 1.5,
+          "detail": "Avg 13 day payment delay"
+        },
+        "resource_utilization": {
+          "score": 9.5,
+          "status": "watch",
+          "value": 0.7156,
+          "deduction": 0.5,
+          "detail": "Resource utilization at 72%"
+        },
+        "change_orders": {
+          "score": 8.5,
+          "status": "warning",
+          "value": 6,
+          "threshold": 1.5,
+          "deduction": 1.5,
+          "detail": "6 change orders vs Europe benchmark 1.5/quarter"
+        },
+        "rfi_volume": {
+          "score": 9.2,
+          "status": "warning",
+          "value": 28,
+          "deduction": 0.8,
+          "detail": "28 RFIs this quarter"
+        },
+        "data_freshness": {
+          "status": "fresh",
+          "value": 5,
+          "deduction": 0
+        }
+      },
+      "rule_flags": [
+        {
+          "type": "threshold_breach",
+          "field": "budget_variance",
+          "severity": "high",
+          "message": "Budget variance +27.2% exceeds Europe threshold by 240%"
+        },
+        {
+          "type": "threshold_breach",
+          "field": "safety",
+          "severity": "high",
+          "message": "5 safety incidents -- well above Europe benchmark of 1.0"
+        },
+        {
+          "type": "leading_indicator",
+          "field": "rfi_volume",
+          "severity": "medium",
+          "message": "Elevated RFI volume (28) may indicate design coordination issues"
+        }
+      ],
+      "data_gaps": 0,
+      "data_quality_score": 1.0,
+      "llm_reasons": [
+        "Substantive PM narrative available for analysis",
+        "3 risk register entries need qualitative assessment"
+      ],
+      "confidence": "medium",
+      "risk_level": "orange",
+      "escalation_level": "monitor",
+      "trend_assessment": "declining based on historical scores",
+      "data_quality_flags": [
+        "Actual spend to date is slightly outdated (5 days old)"
+      ],
+      "quantitative_assessment": "The project's budget variance has exceeded regional benchmarks at +27.2%, and the schedule is 17 days behind, which puts it at risk of further delays. Resource utilization is lower than expected, but safety incidents are slightly higher, and subcontractor payment delay has increased.",
+      "narrative_assessment": "The PM's narrative indicates that weather delays have pushed the project onto the critical path and have consumed all remaining float, leaving no buffer for further disruptions. The PM also mentions that any further delay will push the completion date. However, there is a clear plan for recovery, but it requires weekend work with associated cost and labor relations implications.",
+      "cross_signal_synthesis": "While the quantitative metrics are concerning, the PM's narrative shows a clear understanding of the project's situation and a proactive approach to recovery, making the overall risk level 'orange' rather than 'red'. However, continued monitoring is essential to prevent further delays and cost overruns.",
+      "key_risk_factors": [
+        "Weather-related delays",
+        "Subcontractor payment delay",
+        "Project moving onto the critical path"
+      ],
+      "similar_historical_pattern": "The historical pattern of the Toronto Airport Terminal (2023), which had budget variance at 0.09 and schedule variance at 15 days, suggests a possible outcome where costs could still be managed within reasonable parameters despite the challenges. However, continued caution and close monitoring are essential.",
+      "recommended_actions": [
+        "Implement weekend recovery plan while mitigating costs and labor relations implications",
+        "Enhance communication with subcontractors to improve payment efficiency",
+        "Regularly update contingency plans to ensure the latest risks and challenges are addressed"
+      ]
+    }
+  },
+  {
+    "project": {
+      "id": "NIG-EU-014",
+      "name": "Stockholm Highway Construction",
+      "region": "Europe",
+      "city": "Stockholm",
+      "project_type": "Highway Construction",
+      "phase": "Early Construction",
+      "currency": "EUR",
+      "fx_to_usd": 1.08,
+      "budget_local": 51900000.0,
+      "actual_spend_local": null,
+      "budget_forecast_local": 69490000.0,
+      "schedule_planned_end": "2028-07-29",
+      "schedule_variance_days": 19,
+      "schedule_variance_reported_as": "percentage",
+      "change_orders_this_quarter": 4,
+      "change_order_total_value_local": 2527000.0,
+      "safety_incidents_this_quarter": 2,
+      "resource_planned_headcount": 199,
+      "resource_actual_headcount": 143,
+      "subcontractor_payment_delay_avg_days": 21,
+      "rfi_count_this_quarter": 20,
+      "rfi_avg_response_days": 7.9,
+      "weather_delay_days_this_quarter": 14,
+      "permit_status": "At Risk",
+      "pm_status_narrative": "Weather delays have consumed all remaining float and we are now on the critical path with no buffer. Any further disruption will push the completion date. I've prepared a recovery schedule but it requires weekend work which has cost and labor relations implications.",
+      "risk_register_entries": [
+        "Design coordination gaps between structural and MEP -- unresolved for 3 weeks",
+        "Client relationship deteriorating -- escalation calls now weekly",
+        "Key personnel transition planned -- knowledge transfer in progress"
+      ],
+      "reporting_cadence": "bi-weekly",
+      "days_since_last_update": 5,
+      "start_date": "2025-12-14",
+      "health_category": "clearly_troubled",
+      "ground_truth_score": 2,
+      "historical_scores": [
+        2,
+        1
+      ],
+      "regional_benchmarks": {
+        "acceptable_budget_variance": 0.08,
+        "acceptable_schedule_variance_days": 15,
+        "safety_incident_rate_per_quarter": 1.0,
+        "change_order_rate_per_quarter": 1.5,
+        "rfi_response_days": 4
+      }
+    },
+    "assessment": {
+      "health_score": 3,
+      "rule_score": 1,
+      "ai_score": 4,
+      "score_delta": 3,
+      "scoring_method": "hybrid",
+      "computed_metrics": {
+        "budget_variance_pct": 0.3389,
+        "resource_utilization": 0.7186,
+        "budget_usd": 56052000.0,
+        "forecast_usd": 75049000.0
+      },
+      "rule_risk_level": "red",
+      "rule_confidence": "high",
+      "rule_escalation": "portfolio_review",
+      "rule_trend": "stable",
+      "rule_factors": {
+        "budget": {
+          "score": 6.5,
+          "status": "severe",
+          "value": 0.3389,
+          "threshold": 0.08,
+          "deduction": 3.5,
+          "detail": "Budget variance +33.9% vs Europe threshold +/-8%"
+        },
+        "schedule": {
+          "score": 8.5,
+          "status": "warning",
+          "value": 19,
+          "threshold": 15,
+          "deduction": 1.5,
+          "detail": "Schedule variance 19 days vs Europe threshold 15 days"
+        },
+        "safety": {
+          "score": 8.5,
+          "status": "warning",
+          "value": 2,
+          "threshold": 1.0,
+          "deduction": 1.5,
+          "detail": "2 incidents vs Europe benchmark 1.0/quarter"
+        },
+        "payment_delay": {
+          "score": 7.5,
+          "status": "critical",
+          "value": 21,
+          "deduction": 2.5,
+          "detail": "Avg 21 day payment delay"
+        },
+        "resource_utilization": {
+          "score": 9.5,
+          "status": "watch",
+          "value": 0.7186,
+          "deduction": 0.5,
+          "detail": "Resource utilization at 72%"
+        },
+        "change_orders": {
+          "score": 8.5,
+          "status": "warning",
+          "value": 4,
+          "threshold": 1.5,
+          "deduction": 1.5,
+          "detail": "4 change orders vs Europe benchmark 1.5/quarter"
+        },
+        "rfi_volume": {
+          "score": 9.2,
+          "status": "warning",
+          "value": 20,
+          "deduction": 0.8,
+          "detail": "20 RFIs this quarter"
+        },
+        "data_freshness": {
+          "status": "fresh",
+          "value": 5,
+          "deduction": 0
+        }
+      },
+      "rule_flags": [
+        {
+          "type": "threshold_breach",
+          "field": "budget_variance",
+          "severity": "high",
+          "message": "Budget variance +33.9% exceeds Europe threshold by 324%"
+        },
+        {
+          "type": "threshold_breach",
+          "field": "payment_delay",
+          "severity": "high",
+          "message": "Payment delays avg 21 days -- risk of subcontractor disputes"
+        },
+        {
+          "type": "leading_indicator",
+          "field": "rfi_volume",
+          "severity": "medium",
+          "message": "Elevated RFI volume (20) may indicate design coordination issues"
+        }
+      ],
+      "data_gaps": 0,
+      "data_quality_score": 1.0,
+      "llm_reasons": [
+        "Substantive PM narrative available for analysis",
+        "3 risk register entries need qualitative assessment"
+      ],
+      "confidence": "medium",
+      "risk_level": "orange",
+      "escalation_level": "portfolio_review",
+      "trend_assessment": "declining",
+      "data_quality_flags": [
+        "Actual spend to date is missing"
+      ],
+      "quantitative_assessment": "The project's budget variance is 33.9% and schedule variance is 19 days behind, exceeding regional benchmarks. Resource utilization is at 72%, and subcontractor payment delay is 21 days average.",
+      "narrative_assessment": "The PM's narrative signals significant concerns about project schedule and weather delays, with plans for a recovery schedule involving weekend work. Client relations are also deteriorating.",
+      "cross_signal_synthesis": "While the numbers indicate a troubled project with high budget and schedule risk, the PM's narrative confirms these risks, suggesting a high level of concern and potential for further escalation. Key risk factors driving the score include design coordination gaps, client relationship deterioration, and weather delays.",
+      "key_risk_factors": [
+        "Design coordination gaps between structural and MEP",
+        "Client relationship deteriorating",
+        "Weather delays"
+      ],
+      "similar_historical_pattern": "The project outcome closely resembles 'Madrid Power Station (2023)', where quality issues in concrete work required extensive rework, suggesting a potential for similar rework or significant delays.",
+      "recommended_actions": [
+        "Develop and implement a revised recovery plan with clear milestones and risk mitigation strategies",
+        "Schedule a regular review with the client to re-assess priorities and adjust expectations",
+        "Escalate the design coordination gaps issue to relevant stakeholders for immediate resolution"
+      ]
+    }
+  },
+  {
+    "project": {
+      "id": "NIG-NA-012",
+      "name": "Toronto Industrial Facility",
+      "region": "North America",
+      "city": "Toronto",
+      "project_type": "Industrial Facility",
+      "phase": "Early Construction",
+      "currency": "USD",
+      "fx_to_usd": 1.0,
+      "budget_local": 305000000.0,
+      "actual_spend_local": 208800000.0,
+      "budget_forecast_local": 320560000.0,
+      "schedule_planned_end": "2027-09-24",
+      "schedule_variance_days": -1,
+      "schedule_variance_reported_as": "days",
+      "change_orders_this_quarter": 0,
+      "change_order_total_value_local": 0.0,
+      "safety_incidents_this_quarter": 1,
+      "resource_planned_headcount": 233,
+      "resource_actual_headcount": 198,
+      "subcontractor_payment_delay_avg_days": 4,
+      "rfi_count_this_quarter": 7,
+      "rfi_avg_response_days": 2.9,
+      "weather_delay_days_this_quarter": 3,
+      "permit_status": "On Track",
+      "pm_status_narrative": "Steady execution this quarter. Budget tracking is clean and forecast remains within contingency. The new safety protocols from the regional office have been well received by the site team.",
+      "risk_register_entries": [
+        "Material price escalation -- locked in through fixed-price contracts",
+        "Seasonal weather risk -- mitigated through schedule float"
+      ],
+      "reporting_cadence": "weekly",
+      "days_since_last_update": 1,
+      "start_date": "2025-11-08",
+      "health_category": "healthy",
+      "ground_truth_score": 7,
+      "historical_scores": [
+        8,
+        6
+      ],
+      "regional_benchmarks": {
+        "acceptable_budget_variance": 0.1,
+        "acceptable_schedule_variance_days": 20,
+        "safety_incident_rate_per_quarter": 1.5,
+        "change_order_rate_per_quarter": 2.0,
+        "rfi_response_days": 5
+      }
+    },
+    "assessment": {
+      "health_score": 7,
+      "rule_score": 9,
+      "ai_score": 6,
+      "score_delta": -3,
+      "scoring_method": "hybrid",
+      "computed_metrics": {
+        "budget_variance_pct": 0.051,
+        "resource_utilization": 0.8498,
+        "budget_usd": 305000000.0,
+        "forecast_usd": 320560000.0
+      },
+      "rule_risk_level": "green",
+      "rule_confidence": "high",
+      "rule_escalation": "none",
+      "rule_trend": "improving",
+      "rule_factors": {
+        "budget": {
+          "score": 9.5,
+          "status": "watch",
+          "value": 0.051,
+          "threshold": 0.1,
+          "deduction": 0.5,
+          "detail": "Budget variance +5.1% vs North America threshold +/-10%"
+        },
+        "schedule": {
+          "score": 10.0,
+          "status": "good",
+          "value": -1,
+          "threshold": 20,
+          "deduction": 0.0,
+          "detail": "Schedule variance -1 days vs North America threshold 20 days"
+        },
+        "safety": {
+          "score": 9.5,
+          "status": "watch",
+          "value": 1,
+          "threshold": 1.5,
+          "deduction": 0.5,
+          "detail": "1 incidents vs North America benchmark 1.5/quarter"
+        },
+        "payment_delay": {
+          "score": 10.0,
+          "status": "good",
+          "value": 4,
+          "deduction": 0.0,
+          "detail": "Avg 4 day payment delay"
+        },
+        "resource_utilization": {
+          "score": 10.0,
+          "status": "good",
+          "value": 0.8498,
+          "deduction": 0.0,
+          "detail": "Resource utilization at 85%"
+        },
+        "change_orders": {
+          "score": 10.0,
+          "status": "good",
+          "value": 0,
+          "threshold": 2.0,
+          "deduction": 0.0,
+          "detail": "0 change orders vs North America benchmark 2.0/quarter"
+        },
+        "rfi_volume": {
+          "score": 10.0,
+          "status": "good",
+          "value": 7,
+          "deduction": 0.0,
+          "detail": "7 RFIs this quarter"
+        },
+        "data_freshness": {
+          "status": "fresh",
+          "value": 1,
+          "deduction": 0
+        }
+      },
+      "rule_flags": [],
+      "data_gaps": 0,
+      "data_quality_score": 1.0,
+      "llm_reasons": [
+        "Substantive PM narrative available for analysis",
+        "2 risk register entries need qualitative assessment"
+      ],
+      "confidence": "medium",
+      "risk_level": "yellow",
+      "escalation_level": "monitor",
+      "trend_assessment": "Stable",
+      "data_quality_flags": [
+        "Forecast at Completion value missing"
+      ],
+      "quantitative_assessment": "Budget variance stands at 5.1% above approved budget, actual spend to date is USD 208,800,000, and schedule variance is -1 day behind.",
+      "narrative_assessment": "The PM's narrative signals steady execution, clean budget tracking, and well-received new safety protocols, indicating a healthy project status.",
+      "cross_signal_synthesis": "However, when combining the quantitative data with the narrative, the -1 day schedule variance and 5.1% budget variance raise some concern, indicating potential for minor issues that the PM is actively managing.",
+      "key_risk_factors": [
+        "Schedule variance",
+        "Budget variance",
+        "Subcontractor payment delay"
+      ],
+      "similar_historical_pattern": "Similar to Riyadh Industrial Complex (2024) and Toronto Airport Terminal (2023), which were both steady deliveries despite some pressure.",
+      "recommended_actions": [
+        "Review and validate the project's contingency reserves to ensure they align with the 5.1% budget variance.",
+        "Mitigate any potential risks related to the schedule variance, including reviewing dependencies and critical path activities.",
+        "Monitor and improve the subcontractor payment process to prevent future payment delays."
+      ]
+    }
+  },
+  {
+    "project": {
+      "id": "NIG-ME-019",
+      "name": "Manama Industrial Facility",
+      "region": "Middle East",
+      "city": "Manama",
+      "project_type": "Industrial Facility",
+      "phase": "Mid Construction",
+      "currency": "SAR",
+      "fx_to_usd": 0.267,
+      "budget_local": 384700000.0,
+      "actual_spend_local": 243340000.0,
+      "budget_forecast_local": 446250000.0,
+      "schedule_planned_end": "2026-12-29",
+      "schedule_variance_days": 13,
+      "schedule_variance_reported_as": "days",
+      "change_orders_this_quarter": 3,
+      "change_order_total_value_local": 16002000.0,
+      "safety_incidents_this_quarter": 3,
+      "resource_planned_headcount": 283,
+      "resource_actual_headcount": 198,
+      "subcontractor_payment_delay_avg_days": 3,
+      "rfi_count_this_quarter": 12,
+      "rfi_avg_response_days": 3.7,
+      "weather_delay_days_this_quarter": 6,
+      "permit_status": "On Track",
+      "pm_status_narrative": "[No narrative provided]",
+      "risk_register_entries": [
+        "Material price escalation -- locked in through fixed-price contracts",
+        "Minor permit renewal -- standard process, no concerns"
+      ],
+      "reporting_cadence": "monthly",
+      "days_since_last_update": 3,
+      "start_date": "2025-02-04",
+      "health_category": "troubled_but_explained",
+      "ground_truth_score": 7,
+      "historical_scores": [
+        8,
+        6
+      ],
+      "regional_benchmarks": {
+        "acceptable_budget_variance": 0.15,
+        "acceptable_schedule_variance_days": 30,
+        "safety_incident_rate_per_quarter": 2.0,
+        "change_order_rate_per_quarter": 3.0,
+        "rfi_response_days": 7
+      }
+    },
+    "assessment": {
+      "health_score": 6,
+      "rule_score": 6,
+      "ai_score": null,
+      "score_delta": null,
+      "scoring_method": "rules_only",
+      "computed_metrics": {
+        "budget_variance_pct": 0.16,
+        "resource_utilization": 0.6996,
+        "budget_usd": 102715000.0,
+        "forecast_usd": 119149000.0
+      },
+      "rule_risk_level": "yellow",
+      "rule_confidence": "high",
+      "rule_escalation": "none",
+      "rule_trend": "stable",
+      "rule_factors": {
+        "budget": {
+          "score": 8.5,
+          "status": "warning",
+          "value": 0.16,
+          "threshold": 0.15,
+          "deduction": 1.5,
+          "detail": "Budget variance +16.0% vs Middle East threshold +/-15%"
+        },
+        "schedule": {
+          "score": 9.7,
+          "status": "good",
+          "value": 13,
+          "threshold": 30,
+          "deduction": 0.3,
+          "detail": "Schedule variance 13 days vs Middle East threshold 30 days"
+        },
+        "safety": {
+          "score": 8.5,
+          "status": "warning",
+          "value": 3,
+          "threshold": 2.0,
+          "deduction": 1.5,
+          "detail": "3 incidents vs Middle East benchmark 2.0/quarter"
+        },
+        "payment_delay": {
+          "score": 10.0,
+          "status": "good",
+          "value": 3,
+          "deduction": 0.0,
+          "detail": "Avg 3 day payment delay"
+        },
+        "resource_utilization": {
+          "score": 9.5,
+          "status": "watch",
+          "value": 0.6996,
+          "deduction": 0.5,
+          "detail": "Resource utilization at 70%"
+        },
+        "change_orders": {
+          "score": 10.0,
+          "status": "good",
+          "value": 3,
+          "threshold": 3.0,
+          "deduction": 0.0,
+          "detail": "3 change orders vs Middle East benchmark 3.0/quarter"
+        },
+        "rfi_volume": {
+          "score": 9.7,
+          "status": "watch",
+          "value": 12,
+          "deduction": 0.3,
+          "detail": "12 RFIs this quarter"
+        },
+        "data_freshness": {
+          "status": "fresh",
+          "value": 3,
+          "deduction": 0
+        }
+      },
+      "rule_flags": [],
+      "data_gaps": 0,
+      "data_quality_score": 1.0,
+      "llm_reasons": [
+        "No substantive narrative -- rule score sufficient"
+      ],
+      "confidence": "high",
+      "risk_level": "yellow",
+      "escalation_level": "none",
+      "trend_assessment": "stable",
+      "data_quality_flags": [],
+      "quantitative_assessment": "",
+      "narrative_assessment": "",
+      "cross_signal_synthesis": "",
+      "key_risk_factors": [],
+      "similar_historical_pattern": "",
+      "recommended_actions": []
+    }
+  },
+  {
+    "project": {
+      "id": "NIG-NA-013",
+      "name": "Houston Residential Complex",
+      "region": "North America",
+      "city": "Houston",
+      "project_type": "Residential Complex",
+      "phase": "Early Construction",
+      "currency": "USD",
+      "fx_to_usd": 1.0,
+      "budget_local": 68100000.0,
+      "actual_spend_local": 30800000.0,
+      "budget_forecast_local": 70210000.0,
+      "schedule_planned_end": "2026-12-27",
+      "schedule_variance_days": 6,
+      "schedule_variance_reported_as": "days",
+      "change_orders_this_quarter": 2,
+      "change_order_total_value_local": 2707000.0,
+      "safety_incidents_this_quarter": 0,
+      "resource_planned_headcount": 196,
+      "resource_actual_headcount": 182,
+      "subcontractor_payment_delay_avg_days": 4,
+      "rfi_count_this_quarter": 18,
+      "rfi_avg_response_days": 3.8,
+      "weather_delay_days_this_quarter": 4,
+      "permit_status": "At Risk",
+      "pm_status_narrative": "We're working through some alternatives on the eastern foundation design after the geotech report flagged unexpected soil conditions. Team is managing, but we may need to revisit the approach if the next round of testing confirms the initial findings. Client has been understanding so far.",
+      "risk_register_entries": [
+        "Subcontractor capacity constraints possible in Q3 -- monitoring market availability",
+        "Client decision pending on Phase 2 scope -- may affect procurement timeline",
+        "Geotechnical conditions worse than anticipated -- redesign may be required"
+      ],
+      "reporting_cadence": "weekly",
+      "days_since_last_update": 99,
+      "start_date": "2025-05-09",
+      "health_category": "hidden_trouble",
+      "ground_truth_score": 5,
+      "historical_scores": [
+        6,
+        4
+      ],
+      "regional_benchmarks": {
+        "acceptable_budget_variance": 0.1,
+        "acceptable_schedule_variance_days": 20,
+        "safety_incident_rate_per_quarter": 1.5,
+        "change_order_rate_per_quarter": 2.0,
+        "rfi_response_days": 5
+      }
+    },
+    "assessment": {
+      "health_score": 6,
+      "rule_score": 8,
+      "ai_score": 5,
+      "score_delta": -3,
+      "scoring_method": "hybrid",
+      "computed_metrics": {
+        "budget_variance_pct": 0.031,
+        "resource_utilization": 0.9286,
+        "budget_usd": 68100000.0,
+        "forecast_usd": 70210000.0
+      },
+      "rule_risk_level": "green",
+      "rule_confidence": "high",
+      "rule_escalation": "none",
+      "rule_trend": "improving",
+      "rule_factors": {
+        "budget": {
+          "score": 10.0,
+          "status": "good",
+          "value": 0.031,
+          "threshold": 0.1,
+          "deduction": 0.0,
+          "detail": "Budget variance +3.1% vs North America threshold +/-10%"
+        },
+        "schedule": {
+          "score": 9.7,
+          "status": "good",
+          "value": 6,
+          "threshold": 20,
+          "deduction": 0.3,
+          "detail": "Schedule variance 6 days vs North America threshold 20 days"
+        },
+        "safety": {
+          "score": 10.0,
+          "status": "good",
+          "value": 0,
+          "threshold": 1.5,
+          "deduction": 0.0,
+          "detail": "0 incidents vs North America benchmark 1.5/quarter"
+        },
+        "payment_delay": {
+          "score": 10.0,
+          "status": "good",
+          "value": 4,
+          "deduction": 0.0,
+          "detail": "Avg 4 day payment delay"
+        },
+        "resource_utilization": {
+          "score": 9.5,
+          "status": "watch",
+          "value": 0.9286,
+          "deduction": 0.5,
+          "detail": "Resource utilization at 93%"
+        },
+        "change_orders": {
+          "score": 10.0,
+          "status": "good",
+          "value": 2,
+          "threshold": 2.0,
+          "deduction": 0.0,
+          "detail": "2 change orders vs North America benchmark 2.0/quarter"
+        },
+        "rfi_volume": {
+          "score": 9.7,
+          "status": "watch",
+          "value": 18,
+          "deduction": 0.3,
+          "detail": "18 RFIs this quarter"
+        },
+        "data_freshness": {
+          "status": "stale",
+          "value": 99,
+          "deduction": 0.5
+        }
+      },
+      "rule_flags": [
+        {
+          "type": "data_staleness",
+          "field": "last_update",
+          "severity": "high",
+          "message": "Data is 99 days old -- score reliability reduced"
+        }
+      ],
+      "data_gaps": 0,
+      "data_quality_score": 1.0,
+      "llm_reasons": [
+        "Substantive PM narrative available for analysis",
+        "3 risk register entries need qualitative assessment"
+      ],
+      "confidence": "medium",
+      "risk_level": "orange",
+      "escalation_level": "monitor",
+      "trend_assessment": "Declining, based on historical scores",
+      "data_quality_flags": [
+        "days since last data update is high at 99",
+        "PM narrative is concise but lacks detail on contingency planning"
+      ],
+      "quantitative_assessment": "The project is currently 6 days behind schedule and has a budget variance of +3.1%, with significant change orders and potential geotechnical issues.",
+      "narrative_assessment": "The PM's tone is cautious and indicates uncertainty over the geotechnical findings, suggesting potential design or implementation risks. However, the PM also expresses confidence in the team's ability to manage the issue.",
+      "cross_signal_synthesis": "The numerical data suggests increasing risk, particularly around schedule, while the PM's narrative highlights potential uncertainty and cautious optimism, indicating a medium-level health score.",
+      "key_risk_factors": [
+        "geotechnical issues",
+        "schedule delay",
+        "change orders"
+      ],
+      "similar_historical_pattern": "The outcome and risks associated with the Houston Water Treatment project suggest a potential similar historical pattern.",
+      "recommended_actions": [
+        "Monitor geotechnical testing and contingency planning closely",
+        "Establish clear escalation procedures for unexpected design issues",
+        "Review and adjust the critical path and resource allocation based on recent changes"
+      ]
+    }
+  },
+  {
+    "project": {
+      "id": "NIG-NA-030",
+      "name": "Denver Residential Complex",
+      "region": "North America",
+      "city": "Denver",
+      "project_type": "Residential Complex",
+      "phase": "Commissioning",
+      "currency": "USD",
+      "fx_to_usd": 1.0,
+      "budget_local": 349800000.0,
+      "actual_spend_local": 213630000.0,
+      "budget_forecast_local": 380230000.0,
+      "schedule_planned_end": "2027-05-11",
+      "schedule_variance_days": 3,
+      "schedule_variance_reported_as": "days",
+      "change_orders_this_quarter": 2,
+      "change_order_total_value_local": 5312000.0,
+      "safety_incidents_this_quarter": 0,
+      "resource_planned_headcount": 95,
+      "resource_actual_headcount": 85,
+      "subcontractor_payment_delay_avg_days": 4,
+      "rfi_count_this_quarter": 16,
+      "rfi_avg_response_days": 5.6,
+      "weather_delay_days_this_quarter": 2,
+      "permit_status": "On Track",
+      "pm_status_narrative": "Schedule is technically on track but we're achieving this through significant overtime. The team has been flexible but I'm watching for fatigue. Two key engineers have flagged personal scheduling conflicts for next month. We'll manage.",
+      "risk_register_entries": [
+        "Key personnel transition planned -- knowledge transfer in progress",
+        "Subcontractor capacity constraints possible in Q3 -- monitoring market availability",
+        "Client relationship deteriorating -- escalation calls now weekly"
+      ],
+      "reporting_cadence": "weekly",
+      "days_since_last_update": 7,
+      "start_date": "2025-08-18",
+      "health_category": "hidden_trouble",
+      "ground_truth_score": 5,
+      "historical_scores": [
+        6,
+        5
+      ],
+      "regional_benchmarks": {
+        "acceptable_budget_variance": 0.1,
+        "acceptable_schedule_variance_days": 20,
+        "safety_incident_rate_per_quarter": 1.5,
+        "change_order_rate_per_quarter": 2.0,
+        "rfi_response_days": 5
+      }
+    },
+    "assessment": {
+      "health_score": 7,
+      "rule_score": 9,
+      "ai_score": 6,
+      "score_delta": -3,
+      "scoring_method": "hybrid",
+      "computed_metrics": {
+        "budget_variance_pct": 0.087,
+        "resource_utilization": 0.8947,
+        "budget_usd": 349800000.0,
+        "forecast_usd": 380230000.0
+      },
+      "rule_risk_level": "green",
+      "rule_confidence": "high",
+      "rule_escalation": "none",
+      "rule_trend": "improving",
+      "rule_factors": {
+        "budget": {
+          "score": 9.5,
+          "status": "watch",
+          "value": 0.087,
+          "threshold": 0.1,
+          "deduction": 0.5,
+          "detail": "Budget variance +8.7% vs North America threshold +/-10%"
+        },
+        "schedule": {
+          "score": 9.7,
+          "status": "good",
+          "value": 3,
+          "threshold": 20,
+          "deduction": 0.3,
+          "detail": "Schedule variance 3 days vs North America threshold 20 days"
+        },
+        "safety": {
+          "score": 10.0,
+          "status": "good",
+          "value": 0,
+          "threshold": 1.5,
+          "deduction": 0.0,
+          "detail": "0 incidents vs North America benchmark 1.5/quarter"
+        },
+        "payment_delay": {
+          "score": 10.0,
+          "status": "good",
+          "value": 4,
+          "deduction": 0.0,
+          "detail": "Avg 4 day payment delay"
+        },
+        "resource_utilization": {
+          "score": 10.0,
+          "status": "good",
+          "value": 0.8947,
+          "deduction": 0.0,
+          "detail": "Resource utilization at 89%"
+        },
+        "change_orders": {
+          "score": 10.0,
+          "status": "good",
+          "value": 2,
+          "threshold": 2.0,
+          "deduction": 0.0,
+          "detail": "2 change orders vs North America benchmark 2.0/quarter"
+        },
+        "rfi_volume": {
+          "score": 9.7,
+          "status": "watch",
+          "value": 16,
+          "deduction": 0.3,
+          "detail": "16 RFIs this quarter"
+        },
+        "data_freshness": {
+          "status": "fresh",
+          "value": 7,
+          "deduction": 0
+        }
+      },
+      "rule_flags": [],
+      "data_gaps": 0,
+      "data_quality_score": 1.0,
+      "llm_reasons": [
+        "Substantive PM narrative available for analysis",
+        "3 risk register entries need qualitative assessment"
+      ],
+      "confidence": "medium",
+      "risk_level": "yellow",
+      "escalation_level": "monitor",
+      "trend_assessment": "stable",
+      "data_quality_flags": [
+        "Some metrics stale by 7 days"
+      ],
+      "quantitative_assessment": "Budget variance at 8.7% exceeds regional benchmark, while schedule variance is slightly behind. Actual spend is at USD 213,630,000, and change orders total USD 5,312,000. Resource utilization is high at 89%.",
+      "narrative_assessment": "The PM reports that the schedule is technically on track but notes significant overtime and potential fatigue. Two key engineers have already flagged personal scheduling conflicts.",
+      "cross_signal_synthesis": "While the metrics indicate a slight concern with budget and schedule variances, the PM's narrative hints at a team working long hours to compensate for capacity constraints. This might signal underlying issues that need attention.",
+      "key_risk_factors": [
+        "Budget overrun concerns",
+        "Potential fatigue among key team members",
+        "Possible capacity constraints for subcontractors"
+      ],
+      "similar_historical_pattern": "This resembles the Denver Residential (2024) project, which experienced overrun but preserved margins due to change orders.",
+      "recommended_actions": [
+        "Review and approve additional funding to cover potential overrun",
+        "Schedule team breaks and monitor for fatigue signs",
+        "Mitigate potential capacity issues by renegotiating subcontractor agreements"
+      ]
+    }
+  },
+  {
+    "project": {
+      "id": "NIG-EU-018",
+      "name": "Milan Commercial Building",
+      "region": "Europe",
+      "city": "Milan",
+      "project_type": "Commercial Building",
+      "phase": "Early Construction",
+      "currency": "EUR",
+      "fx_to_usd": 1.08,
+      "budget_local": 301300000.0,
+      "actual_spend_local": null,
+      "budget_forecast_local": 361260000.0,
+      "schedule_planned_end": "2027-02-23",
+      "schedule_variance_days": 16,
+      "schedule_variance_reported_as": "percentage",
+      "change_orders_this_quarter": 5,
+      "change_order_total_value_local": 21573000.0,
+      "safety_incidents_this_quarter": 2,
+      "resource_planned_headcount": 397,
+      "resource_actual_headcount": null,
+      "subcontractor_payment_delay_avg_days": 1,
+      "rfi_count_this_quarter": 12,
+      "rfi_avg_response_days": 4.3,
+      "weather_delay_days_this_quarter": 6,
+      "permit_status": "On Track",
+      "pm_status_narrative": "Budget shows a 22% variance which I know looks alarming. This is entirely the planned acceleration we discussed with the client in the October review -- they're paying for fast-tracking Phase 2 to meet their tenant commitments. Revised budget baseline submitted for approval.",
+      "risk_register_entries": [
+        "Minor permit renewal -- standard process, no concerns",
+        "Seasonal weather risk -- mitigated through schedule float"
+      ],
+      "reporting_cadence": "bi-weekly",
+      "days_since_last_update": 3,
+      "start_date": "2025-06-19",
+      "health_category": "troubled_but_explained",
+      "ground_truth_score": 7,
+      "historical_scores": [
+        6,
+        6
+      ],
+      "regional_benchmarks": {
+        "acceptable_budget_variance": 0.08,
+        "acceptable_schedule_variance_days": 15,
+        "safety_incident_rate_per_quarter": 1.0,
+        "change_order_rate_per_quarter": 1.5,
+        "rfi_response_days": 4
+      }
+    },
+    "assessment": {
+      "health_score": 3,
+      "rule_score": 2,
+      "ai_score": 4,
+      "score_delta": 2,
+      "scoring_method": "hybrid",
+      "computed_metrics": {
+        "budget_variance_pct": 0.199,
+        "resource_utilization": null,
+        "budget_usd": 325404000.0,
+        "forecast_usd": 390161000.0
+      },
+      "rule_risk_level": "red",
+      "rule_confidence": "high",
+      "rule_escalation": "portfolio_review",
+      "rule_trend": "declining",
+      "rule_factors": {
+        "budget": {
+          "score": 6.5,
+          "status": "severe",
+          "value": 0.199,
+          "threshold": 0.08,
+          "deduction": 3.5,
+          "detail": "Budget variance +19.9% vs Europe threshold +/-8%"
+        },
+        "schedule": {
+          "score": 8.5,
+          "status": "warning",
+          "value": 16,
+          "threshold": 15,
+          "deduction": 1.5,
+          "detail": "Schedule variance 16 days vs Europe threshold 15 days"
+        },
+        "safety": {
+          "score": 8.5,
+          "status": "warning",
+          "value": 2,
+          "threshold": 1.0,
+          "deduction": 1.5,
+          "detail": "2 incidents vs Europe benchmark 1.0/quarter"
+        },
+        "payment_delay": {
+          "score": 10.0,
+          "status": "good",
+          "value": 1,
+          "deduction": 0.0,
+          "detail": "Avg 1 day payment delay"
+        },
+        "change_orders": {
+          "score": 8.5,
+          "status": "warning",
+          "value": 5,
+          "threshold": 1.5,
+          "deduction": 1.5,
+          "detail": "5 change orders vs Europe benchmark 1.5/quarter"
+        },
+        "rfi_volume": {
+          "score": 9.7,
+          "status": "watch",
+          "value": 12,
+          "deduction": 0.3,
+          "detail": "12 RFIs this quarter"
+        },
+        "data_freshness": {
+          "status": "fresh",
+          "value": 3,
+          "deduction": 0
+        }
+      },
+      "rule_flags": [
+        {
+          "type": "threshold_breach",
+          "field": "budget_variance",
+          "severity": "high",
+          "message": "Budget variance +19.9% exceeds Europe threshold by 149%"
+        }
+      ],
+      "data_gaps": 0,
+      "data_quality_score": 0.9,
+      "llm_reasons": [
+        "Substantive PM narrative available for analysis",
+        "Mixed signals across metrics -- narrative needed to disambiguate",
+        "2 risk register entries need qualitative assessment"
+      ],
+      "confidence": "medium",
+      "risk_level": "orange",
+      "escalation_level": "monitor",
+      "trend_assessment": "declining",
+      "data_quality_flags": [
+        "missing actual spend to date",
+        "inconsistent change order value reporting in PM narrative vs project metrics"
+      ],
+      "quantitative_assessment": "Budget variance is 20% higher than approved budget, and schedule is 16 days behind. Actual spend to date and resource utilization remain unknown. Change orders and RFI response rates exceed regional benchmarks.",
+      "narrative_assessment": "PM narrative clarifies the unplanned acceleration and its impact on budget, which is reassuring. However, the PM's tone is concise and does not express significant distress or alarm.",
+      "cross_signal_synthesis": "The narrative counters the alarming quantitative assessment, suggesting that the project team has a clear understanding of the situation and is working within approved parameters, despite challenges. However, the project's budget and time risks remain unresolved, and the situation requires close monitoring.",
+      "key_risk_factors": [
+        "budget variance",
+        "schedule delay",
+        "unresolved change orders"
+      ],
+      "similar_historical_pattern": "No strong match",
+      "recommended_actions": [
+        "review and update budget baseline to reflect accelerated phase 2",
+        "schedule review to assess feasibility of recovery",
+        "communication with client to address any concerns over fast-tracking costs"
+      ]
+    }
+  },
+  {
+    "project": {
+      "id": "NIG-ME-002",
+      "name": "Abu Dhabi Highway Construction",
+      "region": "Middle East",
+      "city": "Abu Dhabi",
+      "project_type": "Highway Construction",
+      "phase": "Planning",
+      "currency": "SAR",
+      "fx_to_usd": 0.267,
+      "budget_local": 406300000.0,
+      "actual_spend_local": 179940000.0,
+      "budget_forecast_local": 420520000.0,
+      "schedule_planned_end": "2027-08-28",
+      "schedule_variance_days": -5,
+      "schedule_variance_reported_as": "days",
+      "change_orders_this_quarter": 2,
+      "change_order_total_value_local": 8708000.0,
+      "safety_incidents_this_quarter": 0,
+      "resource_planned_headcount": 124,
+      "resource_actual_headcount": 111,
+      "subcontractor_payment_delay_avg_days": 4,
+      "rfi_count_this_quarter": 9,
+      "rfi_avg_response_days": 2.6,
+      "weather_delay_days_this_quarter": 0,
+      "permit_status": "On Track",
+      "pm_status_narrative": "Good progress on foundations this period. Client is responsive to RFIs and design clarifications are being resolved within SLA. Subcontractor performance is meeting expectations. No concerns to escalate.",
+      "risk_register_entries": [
+        "Seasonal weather risk -- mitigated through schedule float",
+        "Minor permit renewal -- standard process, no concerns"
+      ],
+      "reporting_cadence": "monthly",
+      "days_since_last_update": 4,
+      "start_date": "2026-03-06",
+      "health_category": "healthy",
+      "ground_truth_score": 9,
+      "historical_scores": [
+        9,
+        10
+      ],
+      "regional_benchmarks": {
+        "acceptable_budget_variance": 0.15,
+        "acceptable_schedule_variance_days": 30,
+        "safety_incident_rate_per_quarter": 2.0,
+        "change_order_rate_per_quarter": 3.0,
+        "rfi_response_days": 7
+      }
+    },
+    "assessment": {
+      "health_score": 9,
+      "rule_score": 10,
+      "ai_score": 8,
+      "score_delta": -2,
+      "scoring_method": "hybrid",
+      "computed_metrics": {
+        "budget_variance_pct": 0.035,
+        "resource_utilization": 0.8952,
+        "budget_usd": 108482000.0,
+        "forecast_usd": 112279000.0
+      },
+      "rule_risk_level": "green",
+      "rule_confidence": "high",
+      "rule_escalation": "none",
+      "rule_trend": "stable",
+      "rule_factors": {
+        "budget": {
+          "score": 10.0,
+          "status": "good",
+          "value": 0.035,
+          "threshold": 0.15,
+          "deduction": 0.0,
+          "detail": "Budget variance +3.5% vs Middle East threshold +/-15%"
+        },
+        "schedule": {
+          "score": 10.0,
+          "status": "good",
+          "value": -5,
+          "threshold": 30,
+          "deduction": 0.0,
+          "detail": "Schedule variance -5 days vs Middle East threshold 30 days"
+        },
+        "safety": {
+          "score": 10.0,
+          "status": "good",
+          "value": 0,
+          "threshold": 2.0,
+          "deduction": 0.0,
+          "detail": "0 incidents vs Middle East benchmark 2.0/quarter"
+        },
+        "payment_delay": {
+          "score": 10.0,
+          "status": "good",
+          "value": 4,
+          "deduction": 0.0,
+          "detail": "Avg 4 day payment delay"
+        },
+        "resource_utilization": {
+          "score": 10.0,
+          "status": "good",
+          "value": 0.8952,
+          "deduction": 0.0,
+          "detail": "Resource utilization at 90%"
+        },
+        "change_orders": {
+          "score": 10.0,
+          "status": "good",
+          "value": 2,
+          "threshold": 3.0,
+          "deduction": 0.0,
+          "detail": "2 change orders vs Middle East benchmark 3.0/quarter"
+        },
+        "rfi_volume": {
+          "score": 10.0,
+          "status": "good",
+          "value": 9,
+          "deduction": 0.0,
+          "detail": "9 RFIs this quarter"
+        },
+        "data_freshness": {
+          "status": "fresh",
+          "value": 4,
+          "deduction": 0
+        }
+      },
+      "rule_flags": [],
+      "data_gaps": 0,
+      "data_quality_score": 1.0,
+      "llm_reasons": [
+        "Substantive PM narrative available for analysis",
+        "2 risk register entries need qualitative assessment"
+      ],
+      "confidence": "medium",
+      "risk_level": "yellow",
+      "escalation_level": "monitor",
+      "trend_assessment": "stable",
+      "data_quality_flags": [
+        "Missing EAC breakdown by category"
+      ],
+      "quantitative_assessment": "The project is currently overspending by +3.5% and has a schedule variance of -5 days, which is within the acceptable thresholds. However, the actual spend is increasing, and the subcontractor payment delay is 4 days average.",
+      "narrative_assessment": "The project manager's narrative highlights good progress and client responsiveness to RFIs, which suggests a healthy relationship and well-managed design issues. However, the tone is somewhat muted, possibly indicative of cautious optimism.",
+      "cross_signal_synthesis": "Combining the qualitative and quantitative information, the project seems on track with a stable schedule and acceptable budget variance, but there are hints of potential challenges under the surface, such as increasing actual spend and subcontractor payment delays.",
+      "key_risk_factors": [
+        "Increasing actual spend and risk of blowing budget",
+        "Subcontractor payment delays and potential future disputes",
+        "Schedule risk due to the existing -5 day delay"
+      ],
+      "similar_historical_pattern": "Similar to the Abu Dhabi Pipeline (2023), which experienced payment delays and subcontractor walkoffs, indicating a risk of similar outcomes if not addressed promptly.",
+      "recommended_actions": [
+        "Conduct a thorough EAC breakdown analysis to identify areas of overexpenditure",
+        "Engage with the PM to clarify the strategy for addressing the subcontractor payment delays",
+        "Establish a contingency plan for potential future changes in project scope or schedule"
+      ]
+    }
+  },
+  {
+    "project": {
+      "id": "NIG-NA-028",
+      "name": "Toronto Airport Terminal",
+      "region": "North America",
+      "city": "Toronto",
+      "project_type": "Airport Terminal",
+      "phase": "Commissioning",
+      "currency": "USD",
+      "fx_to_usd": 1.0,
+      "budget_local": 107100000.0,
+      "actual_spend_local": 63510000.0,
+      "budget_forecast_local": 113420000.0,
+      "schedule_planned_end": "2026-07-27",
+      "schedule_variance_days": 9,
+      "schedule_variance_reported_as": "days",
+      "change_orders_this_quarter": 1,
+      "change_order_total_value_local": 1333000.0,
+      "safety_incidents_this_quarter": 0,
+      "resource_planned_headcount": 183,
+      "resource_actual_headcount": 144,
+      "subcontractor_payment_delay_avg_days": 1,
+      "rfi_count_this_quarter": 3,
+      "rfi_avg_response_days": 3.8,
+      "weather_delay_days_this_quarter": 1,
+      "permit_status": "On Track",
+      "pm_status_narrative": "Steady execution this quarter. Budget tracking is clean and forecast remains within contingency. The new safety protocols from the regional office have been well received by the site team.",
+      "risk_register_entries": [
+        "Minor permit renewal -- standard process, no concerns",
+        "Material price escalation -- locked in through fixed-price contracts"
+      ],
+      "reporting_cadence": "weekly",
+      "days_since_last_update": 99,
+      "start_date": "2025-06-16",
+      "health_category": "healthy",
+      "ground_truth_score": 9,
+      "historical_scores": [
+        8,
+        8
+      ],
+      "regional_benchmarks": {
+        "acceptable_budget_variance": 0.1,
+        "acceptable_schedule_variance_days": 20,
+        "safety_incident_rate_per_quarter": 1.5,
+        "change_order_rate_per_quarter": 2.0,
+        "rfi_response_days": 5
+      }
+    },
+    "assessment": {
+      "health_score": 8,
+      "rule_score": 9,
+      "ai_score": 8,
+      "score_delta": -1,
+      "scoring_method": "hybrid",
+      "computed_metrics": {
+        "budget_variance_pct": 0.059,
+        "resource_utilization": 0.7869,
+        "budget_usd": 107100000.0,
+        "forecast_usd": 113420000.0
+      },
+      "rule_risk_level": "green",
+      "rule_confidence": "high",
+      "rule_escalation": "none",
+      "rule_trend": "improving",
+      "rule_factors": {
+        "budget": {
+          "score": 9.5,
+          "status": "watch",
+          "value": 0.059,
+          "threshold": 0.1,
+          "deduction": 0.5,
+          "detail": "Budget variance +5.9% vs North America threshold +/-10%"
+        },
+        "schedule": {
+          "score": 9.7,
+          "status": "good",
+          "value": 9,
+          "threshold": 20,
+          "deduction": 0.3,
+          "detail": "Schedule variance 9 days vs North America threshold 20 days"
+        },
+        "safety": {
+          "score": 10.0,
+          "status": "good",
+          "value": 0,
+          "threshold": 1.5,
+          "deduction": 0.0,
+          "detail": "0 incidents vs North America benchmark 1.5/quarter"
+        },
+        "payment_delay": {
+          "score": 10.0,
+          "status": "good",
+          "value": 1,
+          "deduction": 0.0,
+          "detail": "Avg 1 day payment delay"
+        },
+        "resource_utilization": {
+          "score": 10.0,
+          "status": "good",
+          "value": 0.7869,
+          "deduction": 0.0,
+          "detail": "Resource utilization at 79%"
+        },
+        "change_orders": {
+          "score": 10.0,
+          "status": "good",
+          "value": 1,
+          "threshold": 2.0,
+          "deduction": 0.0,
+          "detail": "1 change orders vs North America benchmark 2.0/quarter"
+        },
+        "rfi_volume": {
+          "score": 10.0,
+          "status": "good",
+          "value": 3,
+          "deduction": 0.0,
+          "detail": "3 RFIs this quarter"
+        },
+        "data_freshness": {
+          "status": "stale",
+          "value": 99,
+          "deduction": 0.5
+        }
+      },
+      "rule_flags": [
+        {
+          "type": "data_staleness",
+          "field": "last_update",
+          "severity": "high",
+          "message": "Data is 99 days old -- score reliability reduced"
+        }
+      ],
+      "data_gaps": 0,
+      "data_quality_score": 1.0,
+      "llm_reasons": [
+        "Substantive PM narrative available for analysis",
+        "2 risk register entries need qualitative assessment"
+      ],
+      "confidence": "high",
+      "risk_level": "green",
+      "escalation_level": "none",
+      "trend_assessment": "stable",
+      "data_quality_flags": [
+        "data stale by 99 days",
+        "limited change order activity"
+      ],
+      "quantitative_assessment": "The project is currently running at a budget variance of +5.9% and is 9 days behind schedule, which exceeds regional benchmarks. However, the safety incident rate remains at 0 incidents.",
+      "narrative_assessment": "The PM's narrative indicates steady execution, with a clean budget track record and the successful implementation of new safety protocols.",
+      "cross_signal_synthesis": "While the quantitative data reveals some areas of concern, the PM's positive narrative and the lack of safety incidents suggest that the project is well-managed and not overly troubled. The project's overall health is rated 8, with a high confidence level.",
+      "key_risk_factors": [
+        "Budget variance (5.9%)",
+        "Schedule slippage (9 days)",
+        "Subcontractor payment delay"
+      ],
+      "similar_historical_pattern": "Toronto Airport Terminal (2023) - both projects are experiencing minor delays and budget variances, but are still on track to deliver a quality result.",
+      "recommended_actions": [
+        "Monitor progress and adjust the forecast as necessary to ensure the project stays on track",
+        "Review and adjust the subcontractor payment schedule to minimize delays",
+        "Continuously evaluate and improve the safety protocols"
+      ]
+    }
+  },
+  {
+    "project": {
+      "id": "NIG-EU-003",
+      "name": "London Bridge Rehabilitation",
+      "region": "Europe",
+      "city": "London",
+      "project_type": "Bridge Rehabilitation",
+      "phase": "Commissioning",
+      "currency": "EUR",
+      "fx_to_usd": 1.08,
+      "budget_local": 165900000.0,
+      "actual_spend_local": 75030000.0,
+      "budget_forecast_local": 173860000.0,
+      "schedule_planned_end": "2027-09-05",
+      "schedule_variance_days": 2,
+      "schedule_variance_reported_as": "percentage",
+      "change_orders_this_quarter": 2,
+      "change_order_total_value_local": 3699000.0,
+      "safety_incidents_this_quarter": 0,
+      "resource_planned_headcount": 231,
+      "resource_actual_headcount": 217,
+      "subcontractor_payment_delay_avg_days": 7,
+      "rfi_count_this_quarter": 13,
+      "rfi_avg_response_days": 5.3,
+      "weather_delay_days_this_quarter": 1,
+      "permit_status": "On Track",
+      "pm_status_narrative": "[No narrative provided]",
+      "risk_register_entries": [
+        "Key personnel transition planned -- knowledge transfer in progress",
+        "Subcontractor capacity constraints possible in Q3 -- monitoring market availability",
+        "Design coordination gaps between structural and MEP -- unresolved for 3 weeks"
+      ],
+      "reporting_cadence": "bi-weekly",
+      "days_since_last_update": 99,
+      "start_date": "2024-12-30",
+      "health_category": "hidden_trouble",
+      "ground_truth_score": 5,
+      "historical_scores": [
+        5,
+        5
+      ],
+      "regional_benchmarks": {
+        "acceptable_budget_variance": 0.08,
+        "acceptable_schedule_variance_days": 15,
+        "safety_incident_rate_per_quarter": 1.0,
+        "change_order_rate_per_quarter": 1.5,
+        "rfi_response_days": 4
+      }
+    },
+    "assessment": {
+      "health_score": 7,
+      "rule_score": 7,
+      "ai_score": null,
+      "score_delta": null,
+      "scoring_method": "rules_only",
+      "computed_metrics": {
+        "budget_variance_pct": 0.048,
+        "resource_utilization": 0.9394,
+        "budget_usd": 179172000.0,
+        "forecast_usd": 187769000.0
+      },
+      "rule_risk_level": "green",
+      "rule_confidence": "high",
+      "rule_escalation": "none",
+      "rule_trend": "improving",
+      "rule_factors": {
+        "budget": {
+          "score": 9.5,
+          "status": "watch",
+          "value": 0.048,
+          "threshold": 0.08,
+          "deduction": 0.5,
+          "detail": "Budget variance +4.8% vs Europe threshold +/-8%"
+        },
+        "schedule": {
+          "score": 9.7,
+          "status": "good",
+          "value": 2,
+          "threshold": 15,
+          "deduction": 0.3,
+          "detail": "Schedule variance 2 days vs Europe threshold 15 days"
+        },
+        "safety": {
+          "score": 10.0,
+          "status": "good",
+          "value": 0,
+          "threshold": 1.0,
+          "deduction": 0.0,
+          "detail": "0 incidents vs Europe benchmark 1.0/quarter"
+        },
+        "payment_delay": {
+          "score": 9.5,
+          "status": "watch",
+          "value": 7,
+          "deduction": 0.5,
+          "detail": "Avg 7 day payment delay"
+        },
+        "resource_utilization": {
+          "score": 9.5,
+          "status": "watch",
+          "value": 0.9394,
+          "deduction": 0.5,
+          "detail": "Resource utilization at 94%"
+        },
+        "change_orders": {
+          "score": 9.5,
+          "status": "watch",
+          "value": 2,
+          "threshold": 1.5,
+          "deduction": 0.5,
+          "detail": "2 change orders vs Europe benchmark 1.5/quarter"
+        },
+        "rfi_volume": {
+          "score": 9.7,
+          "status": "watch",
+          "value": 13,
+          "deduction": 0.3,
+          "detail": "13 RFIs this quarter"
+        },
+        "data_freshness": {
+          "status": "stale",
+          "value": 99,
+          "deduction": 0.5
+        }
+      },
+      "rule_flags": [
+        {
+          "type": "data_staleness",
+          "field": "last_update",
+          "severity": "high",
+          "message": "Data is 99 days old -- score reliability reduced"
+        }
+      ],
+      "data_gaps": 0,
+      "data_quality_score": 1.0,
+      "llm_reasons": [
+        "No substantive narrative -- rule score sufficient"
+      ],
+      "confidence": "high",
+      "risk_level": "green",
+      "escalation_level": "none",
+      "trend_assessment": "improving",
+      "data_quality_flags": [],
+      "quantitative_assessment": "",
+      "narrative_assessment": "",
+      "cross_signal_synthesis": "",
+      "key_risk_factors": [
+        "Data is 99 days old -- score reliability reduced"
+      ],
+      "similar_historical_pattern": "",
+      "recommended_actions": []
+    }
+  },
+  {
+    "project": {
+      "id": "NIG-EU-021",
+      "name": "Amsterdam Rail Extension",
+      "region": "Europe",
+      "city": "Amsterdam",
+      "project_type": "Rail Extension",
+      "phase": "Commissioning",
+      "currency": "EUR",
+      "fx_to_usd": 1.08,
+      "budget_local": 334300000.0,
+      "actual_spend_local": 146600000.0,
+      "budget_forecast_local": 327280000.0,
+      "schedule_planned_end": "2027-02-17",
+      "schedule_variance_days": 4,
+      "schedule_variance_reported_as": "percentage",
+      "change_orders_this_quarter": 1,
+      "change_order_total_value_local": 4669000.0,
+      "safety_incidents_this_quarter": 0,
+      "resource_planned_headcount": 280,
+      "resource_actual_headcount": 249,
+      "subcontractor_payment_delay_avg_days": 4,
+      "rfi_count_this_quarter": 7,
+      "rfi_avg_response_days": 4.5,
+      "weather_delay_days_this_quarter": 2,
+      "permit_status": "On Track",
+      "pm_status_narrative": "All workstreams on track. Procurement lead times are stable. Client satisfaction survey came back positive. We're confident in hitting the next milestone window.",
+      "risk_register_entries": [
+        "Minor permit renewal -- standard process, no concerns",
+        "Seasonal weather risk -- mitigated through schedule float"
+      ],
+      "reporting_cadence": "bi-weekly",
+      "days_since_last_update": 4,
+      "start_date": "2026-01-13",
+      "health_category": "healthy",
+      "ground_truth_score": 8,
+      "historical_scores": [
+        9,
+        9
+      ],
+      "regional_benchmarks": {
+        "acceptable_budget_variance": 0.08,
+        "acceptable_schedule_variance_days": 15,
+        "safety_incident_rate_per_quarter": 1.0,
+        "change_order_rate_per_quarter": 1.5,
+        "rfi_response_days": 4
+      }
+    },
+    "assessment": {
+      "health_score": 9,
+      "rule_score": 10,
+      "ai_score": 8,
+      "score_delta": -2,
+      "scoring_method": "hybrid",
+      "computed_metrics": {
+        "budget_variance_pct": -0.021,
+        "resource_utilization": 0.8893,
+        "budget_usd": 361044000.0,
+        "forecast_usd": 353462000.0
+      },
+      "rule_risk_level": "green",
+      "rule_confidence": "high",
+      "rule_escalation": "none",
+      "rule_trend": "improving",
+      "rule_factors": {
+        "budget": {
+          "score": 10.0,
+          "status": "good",
+          "value": -0.021,
+          "threshold": 0.08,
+          "deduction": 0.0,
+          "detail": "Budget variance -2.1% vs Europe threshold +/-8%"
+        },
+        "schedule": {
+          "score": 9.7,
+          "status": "good",
+          "value": 4,
+          "threshold": 15,
+          "deduction": 0.3,
+          "detail": "Schedule variance 4 days vs Europe threshold 15 days"
+        },
+        "safety": {
+          "score": 10.0,
+          "status": "good",
+          "value": 0,
+          "threshold": 1.0,
+          "deduction": 0.0,
+          "detail": "0 incidents vs Europe benchmark 1.0/quarter"
+        },
+        "payment_delay": {
+          "score": 10.0,
+          "status": "good",
+          "value": 4,
+          "deduction": 0.0,
+          "detail": "Avg 4 day payment delay"
+        },
+        "resource_utilization": {
+          "score": 10.0,
+          "status": "good",
+          "value": 0.8893,
+          "deduction": 0.0,
+          "detail": "Resource utilization at 89%"
+        },
+        "change_orders": {
+          "score": 10.0,
+          "status": "good",
+          "value": 1,
+          "threshold": 1.5,
+          "deduction": 0.0,
+          "detail": "1 change orders vs Europe benchmark 1.5/quarter"
+        },
+        "rfi_volume": {
+          "score": 10.0,
+          "status": "good",
+          "value": 7,
+          "deduction": 0.0,
+          "detail": "7 RFIs this quarter"
+        },
+        "data_freshness": {
+          "status": "fresh",
+          "value": 4,
+          "deduction": 0
+        }
+      },
+      "rule_flags": [],
+      "data_gaps": 0,
+      "data_quality_score": 1.0,
+      "llm_reasons": [
+        "Substantive PM narrative available for analysis",
+        "2 risk register entries need qualitative assessment"
+      ],
+      "confidence": "high",
+      "risk_level": "green",
+      "escalation_level": "none",
+      "trend_assessment": "stable",
+      "data_quality_flags": [
+        "days since last data update: 4"
+      ],
+      "quantitative_assessment": "The budget is relatively healthy with a variance of -2.1%, schedule is behind by 4 days, and change orders are minimal. Resource utilization is low but safety incident rate is zero and subcontractor payment delay is within the benchmark.",
+      "narrative_assessment": "The PM status narrative suggests that the project is performing well, with all workstreams on track, stable procurement lead times, positive client satisfaction, and confidence in hitting the next milestone window. The narrative tone is upbeat and reassuring.",
+      "cross_signal_synthesis": "Considering the quantitative data and the narrative, the project seems to be performing well, with minor issues. However, there is a need for continuous monitoring to ensure the project stays on track.",
+      "key_risk_factors": [
+        "Subcontractor payment delay",
+        "Schedule variance"
+      ],
+      "similar_historical_pattern": "Amsterdam Bridge Rehab (2022) - excellent execution and became internal benchmark",
+      "recommended_actions": [
+        "Continuously monitor the project schedule and costs to keep it on track",
+        "Verify the procurement lead times and ensure no potential bottlenecks emerge",
+        "Regularly communicate with the client to address any concerns and ensure their satisfaction"
+      ]
+    }
+  },
+  {
+    "project": {
+      "id": "NIG-ME-020",
+      "name": "Kuwait City Pipeline Installation",
+      "region": "Middle East",
+      "city": "Kuwait City",
+      "project_type": "Pipeline Installation",
+      "phase": "Late Construction",
+      "currency": "SAR",
+      "fx_to_usd": 0.267,
+      "budget_local": 58900000.0,
+      "actual_spend_local": 38370000.0,
+      "budget_forecast_local": 74390000.0,
+      "schedule_planned_end": "2027-03-28",
+      "schedule_variance_days": 41,
+      "schedule_variance_reported_as": "days",
+      "change_orders_this_quarter": 6,
+      "change_order_total_value_local": 5870000.0,
+      "safety_incidents_this_quarter": 4,
+      "resource_planned_headcount": 173,
+      "resource_actual_headcount": 117,
+      "subcontractor_payment_delay_avg_days": 15,
+      "rfi_count_this_quarter": 28,
+      "rfi_avg_response_days": 7,
+      "weather_delay_days_this_quarter": 7,
+      "permit_status": "On Track",
+      "pm_status_narrative": "Weather delays have consumed all remaining float and we are now on the critical path with no buffer. Any further disruption will push the completion date. I've prepared a recovery schedule but it requires weekend work which has cost and labor relations implications.",
+      "risk_register_entries": [
+        "Subcontractor threatening work stoppage over payment terms dispute",
+        "Client relationship deteriorating -- escalation calls now weekly",
+        "Subcontractor capacity constraints possible in Q3 -- monitoring market availability"
+      ],
+      "reporting_cadence": "monthly",
+      "days_since_last_update": 23,
+      "start_date": "2026-03-08",
+      "health_category": "clearly_troubled",
+      "ground_truth_score": 2,
+      "historical_scores": [
+        5,
+        5
+      ],
+      "regional_benchmarks": {
+        "acceptable_budget_variance": 0.15,
+        "acceptable_schedule_variance_days": 30,
+        "safety_incident_rate_per_quarter": 2.0,
+        "change_order_rate_per_quarter": 3.0,
+        "rfi_response_days": 7
+      }
+    },
+    "assessment": {
+      "health_score": 3,
+      "rule_score": 1,
+      "ai_score": 4,
+      "score_delta": 3,
+      "scoring_method": "hybrid",
+      "computed_metrics": {
+        "budget_variance_pct": 0.263,
+        "resource_utilization": 0.6763,
+        "budget_usd": 15726000.0,
+        "forecast_usd": 19862000.0
+      },
+      "rule_risk_level": "red",
+      "rule_confidence": "high",
+      "rule_escalation": "portfolio_review",
+      "rule_trend": "declining",
+      "rule_factors": {
+        "budget": {
+          "score": 7.5,
+          "status": "critical",
+          "value": 0.263,
+          "threshold": 0.15,
+          "deduction": 2.5,
+          "detail": "Budget variance +26.3% vs Middle East threshold +/-15%"
+        },
+        "schedule": {
+          "score": 8.5,
+          "status": "warning",
+          "value": 41,
+          "threshold": 30,
+          "deduction": 1.5,
+          "detail": "Schedule variance 41 days vs Middle East threshold 30 days"
+        },
+        "safety": {
+          "score": 8.5,
+          "status": "warning",
+          "value": 4,
+          "threshold": 2.0,
+          "deduction": 1.5,
+          "detail": "4 incidents vs Middle East benchmark 2.0/quarter"
+        },
+        "payment_delay": {
+          "score": 8.5,
+          "status": "warning",
+          "value": 15,
+          "deduction": 1.5,
+          "detail": "Avg 15 day payment delay"
+        },
+        "resource_utilization": {
+          "score": 9.5,
+          "status": "watch",
+          "value": 0.6763,
+          "deduction": 0.5,
+          "detail": "Resource utilization at 68%"
+        },
+        "change_orders": {
+          "score": 9.5,
+          "status": "watch",
+          "value": 6,
+          "threshold": 3.0,
+          "deduction": 0.5,
+          "detail": "6 change orders vs Middle East benchmark 3.0/quarter"
+        },
+        "rfi_volume": {
+          "score": 9.2,
+          "status": "warning",
+          "value": 28,
+          "deduction": 0.8,
+          "detail": "28 RFIs this quarter"
+        },
+        "data_freshness": {
+          "status": "stale",
+          "value": 23,
+          "deduction": 0.5
+        }
+      },
+      "rule_flags": [
+        {
+          "type": "threshold_breach",
+          "field": "budget_variance",
+          "severity": "high",
+          "message": "Budget variance +26.3% exceeds Middle East threshold by 75%"
+        },
+        {
+          "type": "data_staleness",
+          "field": "last_update",
+          "severity": "high",
+          "message": "Data is 23 days old -- score reliability reduced"
+        },
+        {
+          "type": "leading_indicator",
+          "field": "rfi_volume",
+          "severity": "medium",
+          "message": "Elevated RFI volume (28) may indicate design coordination issues"
+        }
+      ],
+      "data_gaps": 0,
+      "data_quality_score": 1.0,
+      "llm_reasons": [
+        "Substantive PM narrative available for analysis",
+        "3 risk register entries need qualitative assessment"
+      ],
+      "confidence": "medium",
+      "risk_level": "orange",
+      "escalation_level": "portfolio_review",
+      "trend_assessment": "declining",
+      "data_quality_flags": [
+        "Budget variance computation needs review as +26.3% exceeds regional benchmark of \u00b115%"
+      ],
+      "quantitative_assessment": "The project is facing significant budget and schedule pressures, indicated by 26.3% budget variance and 41 days behind schedule, exceeding regional benchmarks.",
+      "narrative_assessment": "The PM's narrative highlights a critical path issue due to weather delays, and a recovery schedule requiring weekend work which has cost and labor relations implications, indicating a strained project environment.",
+      "cross_signal_synthesis": "The combination of alarming quantitative data and the PM's narrative signals a project in distress, at risk of severe delays and budget overrun, requiring immediate attention.",
+      "key_risk_factors": [
+        "Weather delays",
+        "Subcontractor payment delay",
+        "Client relationship deterioration"
+      ],
+      "similar_historical_pattern": "The historical projects that match this scenario are 'Abu Dhabi Pipeline' and 'Payment delays cascaded into subcontractor walkoffs'",
+      "recommended_actions": [
+        "Conduct a thorough root cause analysis of weather delays and their impact on the schedule",
+        "Negotiate with the subcontractor to resolve payment terms dispute to prevent work stoppage",
+        "Re-engage with the client to address deteriorating relationship and mitigate potential disputes"
+      ]
+    }
+  },
+  {
+    "project": {
+      "id": "NIG-NA-016",
+      "name": "Atlanta Water Treatment Plant",
+      "region": "North America",
+      "city": "Atlanta",
+      "project_type": "Water Treatment Plant",
+      "phase": "Planning",
+      "currency": "USD",
+      "fx_to_usd": 1.0,
+      "budget_local": 93700000.0,
+      "actual_spend_local": 40690000.0,
+      "budget_forecast_local": null,
+      "schedule_planned_end": "2027-02-05",
+      "schedule_variance_days": 5,
+      "schedule_variance_reported_as": "days",
+      "change_orders_this_quarter": 2,
+      "change_order_total_value_local": 2031000.0,
+      "safety_incidents_this_quarter": 0,
+      "resource_planned_headcount": 266,
+      "resource_actual_headcount": 255,
+      "subcontractor_payment_delay_avg_days": 7,
+      "rfi_count_this_quarter": 12,
+      "rfi_avg_response_days": 3.6,
+      "weather_delay_days_this_quarter": 0,
+      "permit_status": "Delayed",
+      "pm_status_narrative": "We're working through some alternatives on the eastern foundation design after the geotech report flagged unexpected soil conditions. Team is managing, but we may need to revisit the approach if the next round of testing confirms the initial findings. Client has been understanding so far.",
+      "risk_register_entries": [
+        "New environmental regulation may require additional compliance documentation",
+        "Subcontractor capacity constraints possible in Q3 -- monitoring market availability",
+        "Client relationship deteriorating -- escalation calls now weekly"
+      ],
+      "reporting_cadence": "weekly",
+      "days_since_last_update": 2,
+      "start_date": "2025-04-12",
+      "health_category": "hidden_trouble",
+      "ground_truth_score": 4,
+      "historical_scores": [
+        3,
+        4
+      ],
+      "regional_benchmarks": {
+        "acceptable_budget_variance": 0.1,
+        "acceptable_schedule_variance_days": 20,
+        "safety_incident_rate_per_quarter": 1.5,
+        "change_order_rate_per_quarter": 2.0,
+        "rfi_response_days": 5
+      }
+    },
+    "assessment": {
+      "health_score": 6,
+      "rule_score": 7,
+      "ai_score": 6,
+      "score_delta": -1,
+      "scoring_method": "hybrid",
+      "computed_metrics": {
+        "budget_variance_pct": null,
+        "resource_utilization": 0.9586,
+        "budget_usd": 93700000.0,
+        "forecast_usd": null
+      },
+      "rule_risk_level": "green",
+      "rule_confidence": "high",
+      "rule_escalation": "none",
+      "rule_trend": "improving",
+      "rule_factors": {
+        "budget": {
+          "score": null,
+          "status": "no_data",
+          "detail": "Budget variance unavailable"
+        },
+        "schedule": {
+          "score": 9.7,
+          "status": "good",
+          "value": 5,
+          "threshold": 20,
+          "deduction": 0.3,
+          "detail": "Schedule variance 5 days vs North America threshold 20 days"
+        },
+        "safety": {
+          "score": 10.0,
+          "status": "good",
+          "value": 0,
+          "threshold": 1.5,
+          "deduction": 0.0,
+          "detail": "0 incidents vs North America benchmark 1.5/quarter"
+        },
+        "payment_delay": {
+          "score": 9.5,
+          "status": "watch",
+          "value": 7,
+          "deduction": 0.5,
+          "detail": "Avg 7 day payment delay"
+        },
+        "resource_utilization": {
+          "score": 8.5,
+          "status": "warning",
+          "value": 0.9586,
+          "deduction": 1.5,
+          "detail": "Resource utilization at 96%"
+        },
+        "change_orders": {
+          "score": 10.0,
+          "status": "good",
+          "value": 2,
+          "threshold": 2.0,
+          "deduction": 0.0,
+          "detail": "2 change orders vs North America benchmark 2.0/quarter"
+        },
+        "rfi_volume": {
+          "score": 9.7,
+          "status": "watch",
+          "value": 12,
+          "deduction": 0.3,
+          "detail": "12 RFIs this quarter"
+        },
+        "data_freshness": {
+          "status": "fresh",
+          "value": 2,
+          "deduction": 0
+        }
+      },
+      "rule_flags": [
+        {
+          "type": "data_gap",
+          "field": "budget_variance",
+          "severity": "high",
+          "message": "Cannot assess budget health -- data missing"
+        },
+        {
+          "type": "pattern",
+          "field": "resource_utilization",
+          "severity": "medium",
+          "message": "Utilization at 96% -- risk of burnout and quality degradation"
+        }
+      ],
+      "data_gaps": 1,
+      "data_quality_score": 0.9,
+      "llm_reasons": [
+        "Substantive PM narrative available for analysis",
+        "Mixed signals across metrics -- narrative needed to disambiguate",
+        "3 risk register entries need qualitative assessment",
+        "Data gaps present -- narrative may fill missing context"
+      ],
+      "confidence": "medium",
+      "risk_level": "yellow",
+      "escalation_level": "monitor",
+      "trend_assessment": "stable",
+      "data_quality_flags": [
+        "Computed budget variance unavailable due to missing forecast"
+      ],
+      "quantitative_assessment": "The project is facing schedule variance with 5 days behind and actual spend to date of USD 40,690,000 is slightly ahead of the approved budget. Subcontractor payment delay and permit status are concerns.",
+      "narrative_assessment": "The PM's narrative indicates an emerging issue with the eastern foundation design, which may warrant a revised approach, yet the client's understanding is reassuring. However, the PM's tone suggests caution, indicating potential risks ahead.",
+      "cross_signal_synthesis": "While the quantitative data shows a project facing some schedule and subcontractor payment delays, the narrative signals emerging design risks that require close monitoring to avoid potential scope or cost overruns.",
+      "key_risk_factors": [
+        "Eastern foundation design issues",
+        "Subcontractor payment delay",
+        "Permit status"
+      ],
+      "similar_historical_pattern": "The historical pattern matches 'Houston Water Treatment (2023)', which also faced geotech issues leading to redesigns, but this project's narrative suggests potential for better risk management.",
+      "recommended_actions": [
+        "Closely monitor the geotech report findings and their implications on the eastern foundation design",
+        "Address the subcontractor payment delay and ensure timely payments",
+        "Collaborate with the client to ensure their needs are met regarding potential scope changes"
+      ]
+    }
+  },
+  {
+    "project": {
+      "id": "NIG-ME-005",
+      "name": "Doha Residential Complex",
+      "region": "Middle East",
+      "city": "Doha",
+      "project_type": "Residential Complex",
+      "phase": "Early Construction",
+      "currency": "SAR",
+      "fx_to_usd": 0.267,
+      "budget_local": 374000000.0,
+      "actual_spend_local": 251390000.0,
+      "budget_forecast_local": 367270000.0,
+      "schedule_planned_end": "2026-10-26",
+      "schedule_variance_days": 5,
+      "schedule_variance_reported_as": "days",
+      "change_orders_this_quarter": 1,
+      "change_order_total_value_local": 6292000.0,
+      "safety_incidents_this_quarter": 0,
+      "resource_planned_headcount": 230,
+      "resource_actual_headcount": 197,
+      "subcontractor_payment_delay_avg_days": 2,
+      "rfi_count_this_quarter": 9,
+      "rfi_avg_response_days": 4.6,
+      "weather_delay_days_this_quarter": 3,
+      "permit_status": "On Track",
+      "pm_status_narrative": "All workstreams on track. Procurement lead times are stable. Client satisfaction survey came back positive. We're confident in hitting the next milestone window.",
+      "risk_register_entries": [
+        "Seasonal weather risk -- mitigated through schedule float",
+        "Minor permit renewal -- standard process, no concerns"
+      ],
+      "reporting_cadence": "monthly",
+      "days_since_last_update": 5,
+      "start_date": "2025-08-05",
+      "health_category": "healthy",
+      "ground_truth_score": 7,
+      "historical_scores": [
+        5,
+        5
+      ],
+      "regional_benchmarks": {
+        "acceptable_budget_variance": 0.15,
+        "acceptable_schedule_variance_days": 30,
+        "safety_incident_rate_per_quarter": 2.0,
+        "change_order_rate_per_quarter": 3.0,
+        "rfi_response_days": 7
+      }
+    },
+    "assessment": {
+      "health_score": 9,
+      "rule_score": 10,
+      "ai_score": 8,
+      "score_delta": -2,
+      "scoring_method": "hybrid",
+      "computed_metrics": {
+        "budget_variance_pct": -0.018,
+        "resource_utilization": 0.8565,
+        "budget_usd": 99858000.0,
+        "forecast_usd": 98061000.0
+      },
+      "rule_risk_level": "green",
+      "rule_confidence": "high",
+      "rule_escalation": "none",
+      "rule_trend": "improving",
+      "rule_factors": {
+        "budget": {
+          "score": 10.0,
+          "status": "good",
+          "value": -0.018,
+          "threshold": 0.15,
+          "deduction": 0.0,
+          "detail": "Budget variance -1.8% vs Middle East threshold +/-15%"
+        },
+        "schedule": {
+          "score": 9.7,
+          "status": "good",
+          "value": 5,
+          "threshold": 30,
+          "deduction": 0.3,
+          "detail": "Schedule variance 5 days vs Middle East threshold 30 days"
+        },
+        "safety": {
+          "score": 10.0,
+          "status": "good",
+          "value": 0,
+          "threshold": 2.0,
+          "deduction": 0.0,
+          "detail": "0 incidents vs Middle East benchmark 2.0/quarter"
+        },
+        "payment_delay": {
+          "score": 10.0,
+          "status": "good",
+          "value": 2,
+          "deduction": 0.0,
+          "detail": "Avg 2 day payment delay"
+        },
+        "resource_utilization": {
+          "score": 10.0,
+          "status": "good",
+          "value": 0.8565,
+          "deduction": 0.0,
+          "detail": "Resource utilization at 86%"
+        },
+        "change_orders": {
+          "score": 10.0,
+          "status": "good",
+          "value": 1,
+          "threshold": 3.0,
+          "deduction": 0.0,
+          "detail": "1 change orders vs Middle East benchmark 3.0/quarter"
+        },
+        "rfi_volume": {
+          "score": 10.0,
+          "status": "good",
+          "value": 9,
+          "deduction": 0.0,
+          "detail": "9 RFIs this quarter"
+        },
+        "data_freshness": {
+          "status": "fresh",
+          "value": 5,
+          "deduction": 0
+        }
+      },
+      "rule_flags": [],
+      "data_gaps": 0,
+      "data_quality_score": 1.0,
+      "llm_reasons": [
+        "Substantive PM narrative available for analysis",
+        "2 risk register entries need qualitative assessment"
+      ],
+      "confidence": "high",
+      "risk_level": "green",
+      "escalation_level": "monitor",
+      "trend_assessment": "stable",
+      "data_quality_flags": [],
+      "quantitative_assessment": "The project is tracking well within regional benchmarks for budget and safety, although it's slightly behind schedule. Resource utilization is high at 86%, while changes orders and RFI response times are also under control.",
+      "narrative_assessment": "The PM's narrative is confident and optimistic, highlighting stable work streams, positive client satisfaction, and no major issues.",
+      "cross_signal_synthesis": "However, the quantitative assessment shows a few red flags under the surface, mainly the slightly above-average budget variance and the schedule delay. The PM's narrative might be hiding some underlying concerns, but the overall tone suggests the project is staying on top of challenges.",
+      "key_risk_factors": [
+        "Schedule delay",
+        "Potential budget creep",
+        "High resource utilization"
+      ],
+      "similar_historical_pattern": "No strong match. However, the project's current score resembles 'London Commercial Tower (2022)' in its excellent execution and stable progress, albeit with slightly higher schedule variance.",
+      "recommended_actions": [
+        "Continue to monitor schedule delay and budget performance to avoid creeping variance.",
+        "Consider adjusting resource allocation to optimize utilization levels.",
+        "Ensure that communication channels with the client remain open to address any concerns early on."
+      ]
+    }
+  },
+  {
+    "project": {
+      "id": "NIG-ME-026",
+      "name": "Abu Dhabi Commercial Building",
+      "region": "Middle East",
+      "city": "Abu Dhabi",
+      "project_type": "Commercial Building",
+      "phase": "Early Construction",
+      "currency": "SAR",
+      "fx_to_usd": 0.267,
+      "budget_local": 338700000.0,
+      "actual_spend_local": 195800000.0,
+      "budget_forecast_local": 362750000.0,
+      "schedule_planned_end": "2026-07-12",
+      "schedule_variance_days": 4,
+      "schedule_variance_reported_as": "days",
+      "change_orders_this_quarter": 0,
+      "change_order_total_value_local": 0.0,
+      "safety_incidents_this_quarter": 1,
+      "resource_planned_headcount": 201,
+      "resource_actual_headcount": null,
+      "subcontractor_payment_delay_avg_days": 3,
+      "rfi_count_this_quarter": 5,
+      "rfi_avg_response_days": 2.4,
+      "weather_delay_days_this_quarter": 1,
+      "permit_status": "On Track",
+      "pm_status_narrative": "Milestone 4 completed two days ahead of schedule. Resource utilization is optimal and we've built a small buffer. The team has proactively identified and mitigated a potential permit delay for Phase 3.",
+      "risk_register_entries": [
+        "Seasonal weather risk -- mitigated through schedule float",
+        "Material price escalation -- locked in through fixed-price contracts"
+      ],
+      "reporting_cadence": "monthly",
+      "days_since_last_update": 5,
+      "start_date": "2025-04-03",
+      "health_category": "healthy",
+      "ground_truth_score": 8,
+      "historical_scores": [
+        7,
+        8
+      ],
+      "regional_benchmarks": {
+        "acceptable_budget_variance": 0.15,
+        "acceptable_schedule_variance_days": 30,
+        "safety_incident_rate_per_quarter": 2.0,
+        "change_order_rate_per_quarter": 3.0,
+        "rfi_response_days": 7
+      }
+    },
+    "assessment": {
+      "health_score": 9,
+      "rule_score": 10,
+      "ai_score": 8,
+      "score_delta": -2,
+      "scoring_method": "hybrid",
+      "computed_metrics": {
+        "budget_variance_pct": 0.071,
+        "resource_utilization": null,
+        "budget_usd": 90433000.0,
+        "forecast_usd": 96854000.0
+      },
+      "rule_risk_level": "green",
+      "rule_confidence": "high",
+      "rule_escalation": "none",
+      "rule_trend": "improving",
+      "rule_factors": {
+        "budget": {
+          "score": 10.0,
+          "status": "good",
+          "value": 0.071,
+          "threshold": 0.15,
+          "deduction": 0.0,
+          "detail": "Budget variance +7.1% vs Middle East threshold +/-15%"
+        },
+        "schedule": {
+          "score": 9.7,
+          "status": "good",
+          "value": 4,
+          "threshold": 30,
+          "deduction": 0.3,
+          "detail": "Schedule variance 4 days vs Middle East threshold 30 days"
+        },
+        "safety": {
+          "score": 10.0,
+          "status": "good",
+          "value": 1,
+          "threshold": 2.0,
+          "deduction": 0.0,
+          "detail": "1 incidents vs Middle East benchmark 2.0/quarter"
+        },
+        "payment_delay": {
+          "score": 10.0,
+          "status": "good",
+          "value": 3,
+          "deduction": 0.0,
+          "detail": "Avg 3 day payment delay"
+        },
+        "change_orders": {
+          "score": 10.0,
+          "status": "good",
+          "value": 0,
+          "threshold": 3.0,
+          "deduction": 0.0,
+          "detail": "0 change orders vs Middle East benchmark 3.0/quarter"
+        },
+        "rfi_volume": {
+          "score": 10.0,
+          "status": "good",
+          "value": 5,
+          "deduction": 0.0,
+          "detail": "5 RFIs this quarter"
+        },
+        "data_freshness": {
+          "status": "fresh",
+          "value": 5,
+          "deduction": 0
+        }
+      },
+      "rule_flags": [],
+      "data_gaps": 0,
+      "data_quality_score": 0.9,
+      "llm_reasons": [
+        "Substantive PM narrative available for analysis",
+        "2 risk register entries need qualitative assessment"
+      ],
+      "confidence": "high",
+      "risk_level": "green",
+      "escalation_level": "monitor",
+      "trend_assessment": "stable",
+      "data_quality_flags": [],
+      "quantitative_assessment": "The project shows a 7.1% budget variance, which is within the acceptable range. Schedule variance is 4 days behind with no significant weather delays. Safety incidents are below the regional benchmark of 2.0/quarter.",
+      "narrative_assessment": "The project manager's tone is optimistic, with Milestone 4 completed ahead of schedule. They've also proactively addressed a potential permit delay and achieved optimal resource utilization.",
+      "cross_signal_synthesis": "The quantitative metrics align with the project manager's narrative, indicating solid project progress. However, the proactive identification of potential permit issues warrants close monitoring to ensure mitigation efforts are successful.",
+      "key_risk_factors": [
+        "Seasonal weather risk",
+        "Subcontractor payment delay risk due to 3-day average delay"
+      ],
+      "similar_historical_pattern": "The project resembles the Dubai Highway Extension's outcome due to the presence of subcontractor disputes. Although addressed proactively in the project's early stages, it may indicate potential future issues.",
+      "recommended_actions": [
+        "Continue close monitoring of subcontractor performance and payment delays to mitigate potential walkoffs.",
+        "Review regional benchmarks for potential areas to improve the project's performance.",
+        "Schedule regular site visits to verify the proactive permit delay mitigation efforts are effective."
+      ]
+    }
+  },
+  {
+    "project": {
+      "id": "NIG-NA-009",
+      "name": "Toronto Commercial Building",
+      "region": "North America",
+      "city": "Toronto",
+      "project_type": "Commercial Building",
+      "phase": "Late Construction",
+      "currency": "USD",
+      "fx_to_usd": 1.0,
+      "budget_local": 422000000.0,
+      "actual_spend_local": 240910000.0,
+      "budget_forecast_local": 564210000.0,
+      "schedule_planned_end": "2028-02-28",
+      "schedule_variance_days": null,
+      "schedule_variance_reported_as": "days",
+      "change_orders_this_quarter": 6,
+      "change_order_total_value_local": 23118000.0,
+      "safety_incidents_this_quarter": 2,
+      "resource_planned_headcount": 82,
+      "resource_actual_headcount": 53,
+      "subcontractor_payment_delay_avg_days": 20,
+      "rfi_count_this_quarter": 28,
+      "rfi_avg_response_days": 8.1,
+      "weather_delay_days_this_quarter": 7,
+      "permit_status": "On Track",
+      "pm_status_narrative": "Quality issues on the concrete pours are requiring remediation work. We've had to demolish and repour two sections. Root cause investigation points to a batching issue at the supplier. We've switched suppliers but the rework has schedule and cost implications that aren't fully quantified yet.",
+      "risk_register_entries": [
+        "Design coordination gaps between structural and MEP -- unresolved for 3 weeks",
+        "Permit approval significantly delayed -- regulatory body unresponsive to follow-ups",
+        "Key personnel transition planned -- knowledge transfer in progress"
+      ],
+      "reporting_cadence": "weekly",
+      "days_since_last_update": 6,
+      "start_date": "2025-11-15",
+      "health_category": "clearly_troubled",
+      "ground_truth_score": 4,
+      "historical_scores": [
+        5,
+        3
+      ],
+      "regional_benchmarks": {
+        "acceptable_budget_variance": 0.1,
+        "acceptable_schedule_variance_days": 20,
+        "safety_incident_rate_per_quarter": 1.5,
+        "change_order_rate_per_quarter": 2.0,
+        "rfi_response_days": 5
+      }
+    },
+    "assessment": {
+      "health_score": 3,
+      "rule_score": 1,
+      "ai_score": 4,
+      "score_delta": 3,
+      "scoring_method": "hybrid",
+      "computed_metrics": {
+        "budget_variance_pct": 0.337,
+        "resource_utilization": 0.6463,
+        "budget_usd": 422000000.0,
+        "forecast_usd": 564210000.0
+      },
+      "rule_risk_level": "red",
+      "rule_confidence": "high",
+      "rule_escalation": "portfolio_review",
+      "rule_trend": "declining",
+      "rule_factors": {
+        "budget": {
+          "score": 6.5,
+          "status": "severe",
+          "value": 0.337,
+          "threshold": 0.1,
+          "deduction": 3.5,
+          "detail": "Budget variance +33.7% vs North America threshold +/-10%"
+        },
+        "schedule": {
+          "score": null,
+          "status": "no_data",
+          "detail": "Schedule variance unavailable"
+        },
+        "safety": {
+          "score": 8.5,
+          "status": "warning",
+          "value": 2,
+          "threshold": 1.5,
+          "deduction": 1.5,
+          "detail": "2 incidents vs North America benchmark 1.5/quarter"
+        },
+        "payment_delay": {
+          "score": 7.5,
+          "status": "critical",
+          "value": 20,
+          "deduction": 2.5,
+          "detail": "Avg 20 day payment delay"
+        },
+        "resource_utilization": {
+          "score": 9.0,
+          "status": "warning",
+          "value": 0.6463,
+          "deduction": 1.0,
+          "detail": "Resource utilization at 65%"
+        },
+        "change_orders": {
+          "score": 8.5,
+          "status": "warning",
+          "value": 6,
+          "threshold": 2.0,
+          "deduction": 1.5,
+          "detail": "6 change orders vs North America benchmark 2.0/quarter"
+        },
+        "rfi_volume": {
+          "score": 9.2,
+          "status": "warning",
+          "value": 28,
+          "deduction": 0.8,
+          "detail": "28 RFIs this quarter"
+        },
+        "data_freshness": {
+          "status": "fresh",
+          "value": 6,
+          "deduction": 0
+        }
+      },
+      "rule_flags": [
+        {
+          "type": "threshold_breach",
+          "field": "budget_variance",
+          "severity": "high",
+          "message": "Budget variance +33.7% exceeds North America threshold by 237%"
+        },
+        {
+          "type": "data_gap",
+          "field": "schedule_variance",
+          "severity": "high",
+          "message": "Cannot assess schedule health -- data missing"
+        },
+        {
+          "type": "threshold_breach",
+          "field": "payment_delay",
+          "severity": "high",
+          "message": "Payment delays avg 20 days -- risk of subcontractor disputes"
+        },
+        {
+          "type": "leading_indicator",
+          "field": "rfi_volume",
+          "severity": "medium",
+          "message": "Elevated RFI volume (28) may indicate design coordination issues"
+        }
+      ],
+      "data_gaps": 1,
+      "data_quality_score": 0.9,
+      "llm_reasons": [
+        "Substantive PM narrative available for analysis",
+        "3 risk register entries need qualitative assessment",
+        "Data gaps present -- narrative may fill missing context"
+      ],
+      "confidence": "medium",
+      "risk_level": "orange",
+      "escalation_level": "portfolio_review",
+      "trend_assessment": "declining",
+      "data_quality_flags": [
+        "Budget variance and actual spend to date may be impacted by change orders and rework. Historical scores are based on two preceding periods only, which may not fully capture trends."
+      ],
+      "quantitative_assessment": "The structured metrics indicate a 33.7% budget variance, a 65% resource utilization rate, and 20-day average subcontractor payment delay, all of which fall above regional benchmarks. Additionally, there have been 28 RFIs with an average response time of 8.1 days.",
+      "narrative_assessment": "The PM's narrative highlights quality issues on concrete pours requiring remediation work, root cause investigation, and supplier changes with unforeseen consequences. This suggests a concerning trend of emerging design and material issues.",
+      "cross_signal_synthesis": "The combination of quantitative metrics indicating a distressed project and the PM's warning signs of quality issues, supplier issues, and unforeseen consequences paints a concerning picture. The situation warrants a high degree of monitoring and potential escalation.",
+      "key_risk_factors": [
+        "Quality issues on concrete pours",
+        "Supplier changes and material issues",
+        "Schedule and cost implications of remediation work"
+      ],
+      "similar_historical_pattern": "This project's trajectory resembles 'Houston Water Treatment (2023)' and 'Abu Dhabi Pipeline (2023)' both of which faced significant cost overruns due to unforeseen site conditions, in this case, quality issues on concrete pours.",
+      "recommended_actions": [
+        "Immediate quality control measures to address and prevent future issues. Review and approval of any change orders related to rework. Development of a revised project schedule to account for unforeseen delays and added costs."
+      ]
+    }
+  },
+  {
+    "project": {
+      "id": "NIG-NA-015",
+      "name": "Miami Water Treatment Plant",
+      "region": "North America",
+      "city": "Miami",
+      "project_type": "Water Treatment Plant",
+      "phase": "Design",
+      "currency": "USD",
+      "fx_to_usd": 1.0,
+      "budget_local": 372000000.0,
+      "actual_spend_local": 207330000.0,
+      "budget_forecast_local": 364930000.0,
+      "schedule_planned_end": "2027-12-14",
+      "schedule_variance_days": 8,
+      "schedule_variance_reported_as": "days",
+      "change_orders_this_quarter": 0,
+      "change_order_total_value_local": 0.0,
+      "safety_incidents_this_quarter": 0,
+      "resource_planned_headcount": 203,
+      "resource_actual_headcount": 172,
+      "subcontractor_payment_delay_avg_days": 1,
+      "rfi_count_this_quarter": 7,
+      "rfi_avg_response_days": 3.0,
+      "weather_delay_days_this_quarter": 2,
+      "permit_status": "On Track",
+      "pm_status_narrative": "Steady execution this quarter. Budget tracking is clean and forecast remains within contingency. The new safety protocols from the regional office have been well received by the site team.",
+      "risk_register_entries": [
+        "Material price escalation -- locked in through fixed-price contracts",
+        "Minor permit renewal -- standard process, no concerns"
+      ],
+      "reporting_cadence": "weekly",
+      "days_since_last_update": 2,
+      "start_date": "2025-01-11",
+      "health_category": "healthy",
+      "ground_truth_score": 7,
+      "historical_scores": [
+        7,
+        6
+      ],
+      "regional_benchmarks": {
+        "acceptable_budget_variance": 0.1,
+        "acceptable_schedule_variance_days": 20,
+        "safety_incident_rate_per_quarter": 1.5,
+        "change_order_rate_per_quarter": 2.0,
+        "rfi_response_days": 5
+      }
+    },
+    "assessment": {
+      "health_score": 9,
+      "rule_score": 10,
+      "ai_score": 8,
+      "score_delta": -2,
+      "scoring_method": "hybrid",
+      "computed_metrics": {
+        "budget_variance_pct": -0.019,
+        "resource_utilization": 0.8473,
+        "budget_usd": 372000000.0,
+        "forecast_usd": 364930000.0
+      },
+      "rule_risk_level": "green",
+      "rule_confidence": "high",
+      "rule_escalation": "none",
+      "rule_trend": "improving",
+      "rule_factors": {
+        "budget": {
+          "score": 10.0,
+          "status": "good",
+          "value": -0.019,
+          "threshold": 0.1,
+          "deduction": 0.0,
+          "detail": "Budget variance -1.9% vs North America threshold +/-10%"
+        },
+        "schedule": {
+          "score": 9.7,
+          "status": "good",
+          "value": 8,
+          "threshold": 20,
+          "deduction": 0.3,
+          "detail": "Schedule variance 8 days vs North America threshold 20 days"
+        },
+        "safety": {
+          "score": 10.0,
+          "status": "good",
+          "value": 0,
+          "threshold": 1.5,
+          "deduction": 0.0,
+          "detail": "0 incidents vs North America benchmark 1.5/quarter"
+        },
+        "payment_delay": {
+          "score": 10.0,
+          "status": "good",
+          "value": 1,
+          "deduction": 0.0,
+          "detail": "Avg 1 day payment delay"
+        },
+        "resource_utilization": {
+          "score": 10.0,
+          "status": "good",
+          "value": 0.8473,
+          "deduction": 0.0,
+          "detail": "Resource utilization at 85%"
+        },
+        "change_orders": {
+          "score": 10.0,
+          "status": "good",
+          "value": 0,
+          "threshold": 2.0,
+          "deduction": 0.0,
+          "detail": "0 change orders vs North America benchmark 2.0/quarter"
+        },
+        "rfi_volume": {
+          "score": 10.0,
+          "status": "good",
+          "value": 7,
+          "deduction": 0.0,
+          "detail": "7 RFIs this quarter"
+        },
+        "data_freshness": {
+          "status": "fresh",
+          "value": 2,
+          "deduction": 0
+        }
+      },
+      "rule_flags": [],
+      "data_gaps": 0,
+      "data_quality_score": 1.0,
+      "llm_reasons": [
+        "Substantive PM narrative available for analysis",
+        "2 risk register entries need qualitative assessment"
+      ],
+      "confidence": "medium",
+      "risk_level": "green",
+      "escalation_level": "monitor",
+      "trend_assessment": "stable",
+      "data_quality_flags": [],
+      "quantitative_assessment": "The project shows a 1.9% budget variance, is 8 days behind schedule, and meets regional benchmarks on safety, change orders, and RFI response time.",
+      "narrative_assessment": "The PM's narrative suggests steady execution with a clean budget track record but does not address potential risks like subcontractor churn or emerging design issues.",
+      "cross_signal_synthesis": "While quantitative metrics indicate a relatively healthy project, the absence of discussion on potential risks in the narrative suggests a lower-than-expected confidence in the project's health.",
+      "key_risk_factors": [
+        "Budget tracking",
+        "Schedule performance",
+        "Subcontractor churn"
+      ],
+      "similar_historical_pattern": "Toronto Airport Terminal (2023), as both projects demonstrate steady delivery and low risk factors",
+      "recommended_actions": [
+        "Regularly review subcontractor performance",
+        "Develop a contingency plan for schedule delays",
+        "Schedule a risk workshop to discuss potential emerging issues"
+      ]
+    }
+  },
+  {
+    "project": {
+      "id": "NIG-EU-007",
+      "name": "Zurich Water Treatment Plant",
+      "region": "Europe",
+      "city": "Zurich",
+      "project_type": "Water Treatment Plant",
+      "phase": "Planning",
+      "currency": "EUR",
+      "fx_to_usd": 1.08,
+      "budget_local": 437200000.0,
+      "actual_spend_local": 248380000.0,
+      "budget_forecast_local": 532950000.0,
+      "schedule_planned_end": "2027-05-06",
+      "schedule_variance_days": 35,
+      "schedule_variance_reported_as": "percentage",
+      "change_orders_this_quarter": 3,
+      "change_order_total_value_local": 18752000.0,
+      "safety_incidents_this_quarter": 0,
+      "resource_planned_headcount": 319,
+      "resource_actual_headcount": 200,
+      "subcontractor_payment_delay_avg_days": 16,
+      "rfi_count_this_quarter": 15,
+      "rfi_avg_response_days": 14.0,
+      "weather_delay_days_this_quarter": 9,
+      "permit_status": "Delayed",
+      "pm_status_narrative": "[No narrative provided]",
+      "risk_register_entries": [
+        "Subcontractor threatening work stoppage over payment terms dispute",
+        "Geotechnical conditions worse than anticipated -- redesign may be required",
+        "Client decision pending on Phase 2 scope -- may affect procurement timeline"
+      ],
+      "reporting_cadence": "bi-weekly",
+      "days_since_last_update": 27,
+      "start_date": "2025-06-23",
+      "health_category": "clearly_troubled",
+      "ground_truth_score": 4,
+      "historical_scores": [
+        5,
+        5
+      ],
+      "regional_benchmarks": {
+        "acceptable_budget_variance": 0.08,
+        "acceptable_schedule_variance_days": 15,
+        "safety_incident_rate_per_quarter": 1.0,
+        "change_order_rate_per_quarter": 1.5,
+        "rfi_response_days": 4
+      }
+    },
+    "assessment": {
+      "health_score": 1,
+      "rule_score": 1,
+      "ai_score": null,
+      "score_delta": null,
+      "scoring_method": "rules_only",
+      "computed_metrics": {
+        "budget_variance_pct": 0.219,
+        "resource_utilization": 0.627,
+        "budget_usd": 472176000.0,
+        "forecast_usd": 575586000.0
+      },
+      "rule_risk_level": "red",
+      "rule_confidence": "high",
+      "rule_escalation": "portfolio_review",
+      "rule_trend": "declining",
+      "rule_factors": {
+        "budget": {
+          "score": 6.5,
+          "status": "severe",
+          "value": 0.219,
+          "threshold": 0.08,
+          "deduction": 3.5,
+          "detail": "Budget variance +21.9% vs Europe threshold +/-8%"
+        },
+        "schedule": {
+          "score": 7.0,
+          "status": "severe",
+          "value": 35,
+          "threshold": 15,
+          "deduction": 3.0,
+          "detail": "Schedule variance 35 days vs Europe threshold 15 days"
+        },
+        "safety": {
+          "score": 10.0,
+          "status": "good",
+          "value": 0,
+          "threshold": 1.0,
+          "deduction": 0.0,
+          "detail": "0 incidents vs Europe benchmark 1.0/quarter"
+        },
+        "payment_delay": {
+          "score": 7.5,
+          "status": "critical",
+          "value": 16,
+          "deduction": 2.5,
+          "detail": "Avg 16 day payment delay"
+        },
+        "resource_utilization": {
+          "score": 9.0,
+          "status": "warning",
+          "value": 0.627,
+          "deduction": 1.0,
+          "detail": "Resource utilization at 63%"
+        },
+        "change_orders": {
+          "score": 9.5,
+          "status": "watch",
+          "value": 3,
+          "threshold": 1.5,
+          "deduction": 0.5,
+          "detail": "3 change orders vs Europe benchmark 1.5/quarter"
+        },
+        "rfi_volume": {
+          "score": 9.7,
+          "status": "watch",
+          "value": 15,
+          "deduction": 0.3,
+          "detail": "15 RFIs this quarter"
+        },
+        "data_freshness": {
+          "status": "stale",
+          "value": 27,
+          "deduction": 0.5
+        }
+      },
+      "rule_flags": [
+        {
+          "type": "threshold_breach",
+          "field": "budget_variance",
+          "severity": "high",
+          "message": "Budget variance +21.9% exceeds Europe threshold by 174%"
+        },
+        {
+          "type": "threshold_breach",
+          "field": "schedule_variance",
+          "severity": "high",
+          "message": "Schedule 35 days behind -- exceeds Europe tolerance of 15 days"
+        },
+        {
+          "type": "threshold_breach",
+          "field": "payment_delay",
+          "severity": "high",
+          "message": "Payment delays avg 16 days -- risk of subcontractor disputes"
+        },
+        {
+          "type": "data_staleness",
+          "field": "last_update",
+          "severity": "high",
+          "message": "Data is 27 days old -- score reliability reduced"
+        }
+      ],
+      "data_gaps": 0,
+      "data_quality_score": 1.0,
+      "llm_reasons": [
+        "No substantive narrative -- rule score sufficient"
+      ],
+      "confidence": "high",
+      "risk_level": "red",
+      "escalation_level": "portfolio_review",
+      "trend_assessment": "declining",
+      "data_quality_flags": [],
+      "quantitative_assessment": "",
+      "narrative_assessment": "",
+      "cross_signal_synthesis": "",
+      "key_risk_factors": [
+        "Budget variance +21.9% exceeds Europe threshold by 174%",
+        "Schedule 35 days behind -- exceeds Europe tolerance of 15 days",
+        "Payment delays avg 16 days -- risk of subcontractor disputes"
+      ],
+      "similar_historical_pattern": "",
+      "recommended_actions": []
+    }
+  },
+  {
+    "project": {
+      "id": "NIG-NA-004",
+      "name": "Houston Pipeline Installation",
+      "region": "North America",
+      "city": "Houston",
+      "project_type": "Pipeline Installation",
+      "phase": "Planning",
+      "currency": "USD",
+      "fx_to_usd": 1.0,
+      "budget_local": 436000000.0,
+      "actual_spend_local": 198100000.0,
+      "budget_forecast_local": null,
+      "schedule_planned_end": "2027-05-05",
+      "schedule_variance_days": 16,
+      "schedule_variance_reported_as": "days",
+      "change_orders_this_quarter": 7,
+      "change_order_total_value_local": 57517000.0,
+      "safety_incidents_this_quarter": 5,
+      "resource_planned_headcount": 127,
+      "resource_actual_headcount": 87,
+      "subcontractor_payment_delay_avg_days": 24,
+      "rfi_count_this_quarter": 22,
+      "rfi_avg_response_days": 8.5,
+      "weather_delay_days_this_quarter": 15,
+      "permit_status": "At Risk",
+      "pm_status_narrative": "I need to be direct -- this project is under significant pressure. We've lost our lead structural engineer, the concrete supplier has notified us of a 4-week delay, and the client has added scope without agreeing to a timeline extension. I need support from the regional office.",
+      "risk_register_entries": [
+        "Permit approval significantly delayed -- regulatory body unresponsive to follow-ups",
+        "Geotechnical conditions worse than anticipated -- redesign may be required",
+        "Key personnel transition planned -- knowledge transfer in progress"
+      ],
+      "reporting_cadence": "weekly",
+      "days_since_last_update": 31,
+      "start_date": "2025-09-26",
+      "health_category": "clearly_troubled",
+      "ground_truth_score": 3,
+      "historical_scores": [
+        3,
+        3
+      ],
+      "regional_benchmarks": {
+        "acceptable_budget_variance": 0.1,
+        "acceptable_schedule_variance_days": 20,
+        "safety_incident_rate_per_quarter": 1.5,
+        "change_order_rate_per_quarter": 2.0,
+        "rfi_response_days": 5
+      }
+    },
+    "assessment": {
+      "health_score": 3,
+      "rule_score": 1,
+      "ai_score": 4,
+      "score_delta": 3,
+      "scoring_method": "hybrid",
+      "computed_metrics": {
+        "budget_variance_pct": null,
+        "resource_utilization": 0.685,
+        "budget_usd": 436000000.0,
+        "forecast_usd": null
+      },
+      "rule_risk_level": "red",
+      "rule_confidence": "high",
+      "rule_escalation": "portfolio_review",
+      "rule_trend": "declining",
+      "rule_factors": {
+        "budget": {
+          "score": null,
+          "status": "no_data",
+          "detail": "Budget variance unavailable"
+        },
+        "schedule": {
+          "score": 9.2,
+          "status": "watch",
+          "value": 16,
+          "threshold": 20,
+          "deduction": 0.8,
+          "detail": "Schedule variance 16 days vs North America threshold 20 days"
+        },
+        "safety": {
+          "score": 7.5,
+          "status": "critical",
+          "value": 5,
+          "threshold": 1.5,
+          "deduction": 2.5,
+          "detail": "5 incidents vs North America benchmark 1.5/quarter"
+        },
+        "payment_delay": {
+          "score": 7.5,
+          "status": "critical",
+          "value": 24,
+          "deduction": 2.5,
+          "detail": "Avg 24 day payment delay"
+        },
+        "resource_utilization": {
+          "score": 9.5,
+          "status": "watch",
+          "value": 0.685,
+          "deduction": 0.5,
+          "detail": "Resource utilization at 68%"
+        },
+        "change_orders": {
+          "score": 8.5,
+          "status": "warning",
+          "value": 7,
+          "threshold": 2.0,
+          "deduction": 1.5,
+          "detail": "7 change orders vs North America benchmark 2.0/quarter"
+        },
+        "rfi_volume": {
+          "score": 9.2,
+          "status": "warning",
+          "value": 22,
+          "deduction": 0.8,
+          "detail": "22 RFIs this quarter"
+        },
+        "data_freshness": {
+          "status": "stale",
+          "value": 31,
+          "deduction": 0.5
+        }
+      },
+      "rule_flags": [
+        {
+          "type": "data_gap",
+          "field": "budget_variance",
+          "severity": "high",
+          "message": "Cannot assess budget health -- data missing"
+        },
+        {
+          "type": "threshold_breach",
+          "field": "safety",
+          "severity": "high",
+          "message": "5 safety incidents -- well above North America benchmark of 1.5"
+        },
+        {
+          "type": "threshold_breach",
+          "field": "payment_delay",
+          "severity": "high",
+          "message": "Payment delays avg 24 days -- risk of subcontractor disputes"
+        },
+        {
+          "type": "data_staleness",
+          "field": "last_update",
+          "severity": "high",
+          "message": "Data is 31 days old -- score reliability reduced"
+        },
+        {
+          "type": "leading_indicator",
+          "field": "rfi_volume",
+          "severity": "medium",
+          "message": "Elevated RFI volume (22) may indicate design coordination issues"
+        }
+      ],
+      "data_gaps": 1,
+      "data_quality_score": 0.9,
+      "llm_reasons": [
+        "Substantive PM narrative available for analysis",
+        "3 risk register entries need qualitative assessment",
+        "Data gaps present -- narrative may fill missing context"
+      ],
+      "confidence": "medium",
+      "risk_level": "orange",
+      "escalation_level": "monitor",
+      "trend_assessment": "declining based on historical scores",
+      "data_quality_flags": [
+        "budget variance (EAC vs BAC): N/A"
+      ],
+      "quantitative_assessment": "The project is running behind schedule by 16 days and has a high actual spend to date, exceeding 45% of the total budget. Safety incidents are above regional benchmarks and resource utilization is below target.",
+      "narrative_assessment": "The PM narrative signals significant pressure on the project, with a lost key personnel, material supplier delays, and client-added scope without agreed timeline extension, indicating potential for delays and cost escalation.",
+      "cross_signal_synthesis": "The combination of the project's quantitative and narrative data suggests that the project is likely to experience further delays and cost overruns, necessitating close monitoring and potential intervention.",
+      "key_risk_factors": [
+        "Schedule, Resource, Change Orders"
+      ],
+      "similar_historical_pattern": "Abu Dhabi Pipeline (2023), which experienced payment delays leading to subcontractor walkoffs, resulting in significant delays and cost overruns",
+      "recommended_actions": [
+        "Request an updated forecast and revised project plan from the PM to address the scope and schedule impacts. Engage with the regional office to provide necessary support. Consider revising the contingency plan to address potential risks"
+      ]
+    }
+  },
+  {
+    "project": {
+      "id": "NIG-ME-011",
+      "name": "Riyadh Highway Construction",
+      "region": "Middle East",
+      "city": "Riyadh",
+      "project_type": "Highway Construction",
+      "phase": "Late Construction",
+      "currency": "SAR",
+      "fx_to_usd": 0.267,
+      "budget_local": 355000000.0,
+      "actual_spend_local": 162020000.0,
+      "budget_forecast_local": 459720000.0,
+      "schedule_planned_end": "2027-05-13",
+      "schedule_variance_days": 20,
+      "schedule_variance_reported_as": "days",
+      "change_orders_this_quarter": 4,
+      "change_order_total_value_local": 22838000.0,
+      "safety_incidents_this_quarter": 3,
+      "resource_planned_headcount": 303,
+      "resource_actual_headcount": 218,
+      "subcontractor_payment_delay_avg_days": 25,
+      "rfi_count_this_quarter": 15,
+      "rfi_avg_response_days": 7,
+      "weather_delay_days_this_quarter": 15,
+      "permit_status": "On Track",
+      "pm_status_narrative": "Continued challenges with the curtain wall installation. The design team and contractor are not aligned on tolerances and we've had two failed inspections. I've escalated to the regional engineering lead but resolution timeline is unclear. Client is aware and increasingly frustrated.",
+      "risk_register_entries": [
+        "Subcontractor threatening work stoppage over payment terms dispute",
+        "Client relationship deteriorating -- escalation calls now weekly",
+        "New environmental regulation may require additional compliance documentation"
+      ],
+      "reporting_cadence": "monthly",
+      "days_since_last_update": 34,
+      "start_date": "2025-04-20",
+      "health_category": "clearly_troubled",
+      "ground_truth_score": 4,
+      "historical_scores": [
+        3,
+        4
+      ],
+      "regional_benchmarks": {
+        "acceptable_budget_variance": 0.15,
+        "acceptable_schedule_variance_days": 30,
+        "safety_incident_rate_per_quarter": 2.0,
+        "change_order_rate_per_quarter": 3.0,
+        "rfi_response_days": 7
+      }
+    },
+    "assessment": {
+      "health_score": 3,
+      "rule_score": 1,
+      "ai_score": 5,
+      "score_delta": 4,
+      "scoring_method": "hybrid",
+      "computed_metrics": {
+        "budget_variance_pct": 0.295,
+        "resource_utilization": 0.7195,
+        "budget_usd": 94785000.0,
+        "forecast_usd": 122745000.0
+      },
+      "rule_risk_level": "red",
+      "rule_confidence": "high",
+      "rule_escalation": "portfolio_review",
+      "rule_trend": "declining",
+      "rule_factors": {
+        "budget": {
+          "score": 7.5,
+          "status": "critical",
+          "value": 0.295,
+          "threshold": 0.15,
+          "deduction": 2.5,
+          "detail": "Budget variance +29.5% vs Middle East threshold +/-15%"
+        },
+        "schedule": {
+          "score": 9.2,
+          "status": "watch",
+          "value": 20,
+          "threshold": 30,
+          "deduction": 0.8,
+          "detail": "Schedule variance 20 days vs Middle East threshold 30 days"
+        },
+        "safety": {
+          "score": 8.5,
+          "status": "warning",
+          "value": 3,
+          "threshold": 2.0,
+          "deduction": 1.5,
+          "detail": "3 incidents vs Middle East benchmark 2.0/quarter"
+        },
+        "payment_delay": {
+          "score": 7.5,
+          "status": "critical",
+          "value": 25,
+          "deduction": 2.5,
+          "detail": "Avg 25 day payment delay"
+        },
+        "resource_utilization": {
+          "score": 9.5,
+          "status": "watch",
+          "value": 0.7195,
+          "deduction": 0.5,
+          "detail": "Resource utilization at 72%"
+        },
+        "change_orders": {
+          "score": 9.5,
+          "status": "watch",
+          "value": 4,
+          "threshold": 3.0,
+          "deduction": 0.5,
+          "detail": "4 change orders vs Middle East benchmark 3.0/quarter"
+        },
+        "rfi_volume": {
+          "score": 9.7,
+          "status": "watch",
+          "value": 15,
+          "deduction": 0.3,
+          "detail": "15 RFIs this quarter"
+        },
+        "data_freshness": {
+          "status": "stale",
+          "value": 34,
+          "deduction": 0.5
+        }
+      },
+      "rule_flags": [
+        {
+          "type": "threshold_breach",
+          "field": "budget_variance",
+          "severity": "high",
+          "message": "Budget variance +29.5% exceeds Middle East threshold by 97%"
+        },
+        {
+          "type": "threshold_breach",
+          "field": "payment_delay",
+          "severity": "high",
+          "message": "Payment delays avg 25 days -- risk of subcontractor disputes"
+        },
+        {
+          "type": "data_staleness",
+          "field": "last_update",
+          "severity": "high",
+          "message": "Data is 34 days old -- score reliability reduced"
+        }
+      ],
+      "data_gaps": 0,
+      "data_quality_score": 1.0,
+      "llm_reasons": [
+        "Substantive PM narrative available for analysis",
+        "3 risk register entries need qualitative assessment"
+      ],
+      "confidence": "medium",
+      "risk_level": "orange",
+      "escalation_level": "regional_director",
+      "trend_assessment": "declining based on historical scores",
+      "data_quality_flags": [
+        "missing recent weather forecast and subcontractor payment data"
+      ],
+      "quantitative_assessment": "Budget is 29.5% over original projections, schedule is 20 days behind the planned completion, and resource utilization is at 72%. However, safety incidents and RFIs are within acceptable benchmarks.",
+      "narrative_assessment": "The PM's narrative signals concern and escalating issues with subcontractor relationships, client frustration, and potential design disputes, highlighting a potentially unhealthy project.",
+      "cross_signal_synthesis": "While the quantitative metrics show budget and schedule variance, it is the PM's narrative that reveals the root causes, emphasizing the need for urgent resolution of design issues, payment disputes, and potential client relationship strain.",
+      "key_risk_factors": [
+        "subcontractor relations",
+        "design disputes",
+        "client relationship"
+      ],
+      "similar_historical_pattern": "This project is reminiscent of the Abu Dhabi Pipeline project, which suffered from payment delays and walk-offs by subcontractors.",
+      "recommended_actions": [
+        "Urgently escalate and resolve design issues with the subcontractor",
+        "Address and mitigate payment disputes with the subcontractor",
+        "Reassess and update the project budget to account for recent changes"
+      ]
+    }
+  },
+  {
+    "project": {
+      "id": "NIG-ME-008",
+      "name": "Riyadh Residential Complex",
+      "region": "Middle East",
+      "city": "Riyadh",
+      "project_type": "Residential Complex",
+      "phase": "Mid Construction",
+      "currency": "SAR",
+      "fx_to_usd": 0.267,
+      "budget_local": 64400000.0,
+      "actual_spend_local": 33840000.0,
+      "budget_forecast_local": 65950000.0,
+      "schedule_planned_end": "2026-08-01",
+      "schedule_variance_days": 2,
+      "schedule_variance_reported_as": "days",
+      "change_orders_this_quarter": 2,
+      "change_order_total_value_local": 1339000.0,
+      "safety_incidents_this_quarter": 0,
+      "resource_planned_headcount": 279,
+      "resource_actual_headcount": 251,
+      "subcontractor_payment_delay_avg_days": 5,
+      "rfi_count_this_quarter": 15,
+      "rfi_avg_response_days": 4.7,
+      "weather_delay_days_this_quarter": 5,
+      "permit_status": "At Risk",
+      "pm_status_narrative": "Budget remains within tolerance. However, we're seeing material cost escalation that isn't yet reflected in the forecast. I've raised this with procurement and we're working through alternatives. May need to have a conversation about contingency access in the next review.",
+      "risk_register_entries": [
+        "New environmental regulation may require additional compliance documentation",
+        "Subcontractor capacity constraints possible in Q3 -- monitoring market availability",
+        "Subcontractor threatening work stoppage over payment terms dispute"
+      ],
+      "reporting_cadence": "monthly",
+      "days_since_last_update": 7,
+      "start_date": "2025-02-06",
+      "health_category": "hidden_trouble",
+      "ground_truth_score": 4,
+      "historical_scores": [
+        4,
+        4
+      ],
+      "regional_benchmarks": {
+        "acceptable_budget_variance": 0.15,
+        "acceptable_schedule_variance_days": 30,
+        "safety_incident_rate_per_quarter": 2.0,
+        "change_order_rate_per_quarter": 3.0,
+        "rfi_response_days": 7
+      }
+    },
+    "assessment": {
+      "health_score": 7,
+      "rule_score": 9,
+      "ai_score": 6,
+      "score_delta": -3,
+      "scoring_method": "hybrid",
+      "computed_metrics": {
+        "budget_variance_pct": 0.0241,
+        "resource_utilization": 0.8996,
+        "budget_usd": 17195000.0,
+        "forecast_usd": 17609000.0
+      },
+      "rule_risk_level": "green",
+      "rule_confidence": "high",
+      "rule_escalation": "none",
+      "rule_trend": "improving",
+      "rule_factors": {
+        "budget": {
+          "score": 10.0,
+          "status": "good",
+          "value": 0.0241,
+          "threshold": 0.15,
+          "deduction": 0.0,
+          "detail": "Budget variance +2.4% vs Middle East threshold +/-15%"
+        },
+        "schedule": {
+          "score": 9.7,
+          "status": "good",
+          "value": 2,
+          "threshold": 30,
+          "deduction": 0.3,
+          "detail": "Schedule variance 2 days vs Middle East threshold 30 days"
+        },
+        "safety": {
+          "score": 10.0,
+          "status": "good",
+          "value": 0,
+          "threshold": 2.0,
+          "deduction": 0.0,
+          "detail": "0 incidents vs Middle East benchmark 2.0/quarter"
+        },
+        "payment_delay": {
+          "score": 10.0,
+          "status": "good",
+          "value": 5,
+          "deduction": 0.0,
+          "detail": "Avg 5 day payment delay"
+        },
+        "resource_utilization": {
+          "score": 10.0,
+          "status": "good",
+          "value": 0.8996,
+          "deduction": 0.0,
+          "detail": "Resource utilization at 90%"
+        },
+        "change_orders": {
+          "score": 10.0,
+          "status": "good",
+          "value": 2,
+          "threshold": 3.0,
+          "deduction": 0.0,
+          "detail": "2 change orders vs Middle East benchmark 3.0/quarter"
+        },
+        "rfi_volume": {
+          "score": 9.7,
+          "status": "watch",
+          "value": 15,
+          "deduction": 0.3,
+          "detail": "15 RFIs this quarter"
+        },
+        "data_freshness": {
+          "status": "fresh",
+          "value": 7,
+          "deduction": 0
+        }
+      },
+      "rule_flags": [],
+      "data_gaps": 0,
+      "data_quality_score": 1.0,
+      "llm_reasons": [
+        "Substantive PM narrative available for analysis",
+        "3 risk register entries need qualitative assessment"
+      ],
+      "confidence": "medium",
+      "risk_level": "yellow",
+      "escalation_level": "monitor",
+      "trend_assessment": "stable",
+      "data_quality_flags": [
+        "Budget variances computed by rule engine, but manual review of forecast is warranted",
+        "Days since last data update is 7, not affecting the assessment directly"
+      ],
+      "quantitative_assessment": "The budget is slightly over, with a 2.4% variance to date, while the project is 2 days behind schedule. Resource utilization is high, at 90%, and subcontractor payment delay averages 5 days.",
+      "narrative_assessment": "The PM warns of potential material cost escalation not yet reflected in the forecast, hinting at a possible budget overrun. The tone suggests proactive efforts, but caution is required.",
+      "cross_signal_synthesis": "Although the numbers indicate a manageable situation, the PM's warnings and the history of similar projects (e.g., Abu Dhabi Pipeline) suggest potential risks, warranting closer monitoring.",
+      "key_risk_factors": [
+        "Material cost escalation",
+        "Potential budget overrun",
+        "Subcontractor capacity or payment issues"
+      ],
+      "similar_historical_pattern": "Abu Dhabi Pipeline (2023), experiencing payment delays that cascaded into subcontractor walkoffs, presents a similar risk profile.",
+      "recommended_actions": [
+        "Reassess the procurement strategy for material costs and consider contingencies",
+        "Monitor the subcontractor's capacity and work towards resolving potential payment issues",
+        "Increase monitoring of material costs and schedule variance"
+      ]
+    }
+  },
+  {
+    "project": {
+      "id": "NIG-NA-006",
+      "name": "Seattle Airport Terminal",
+      "region": "North America",
+      "city": "Seattle",
+      "project_type": "Airport Terminal",
+      "phase": "Design",
+      "currency": "USD",
+      "fx_to_usd": 1.0,
+      "budget_local": 177000000.0,
+      "actual_spend_local": 118130000.0,
+      "budget_forecast_local": 219130000.0,
+      "schedule_planned_end": "2026-09-26",
+      "schedule_variance_days": 22,
+      "schedule_variance_reported_as": "days",
+      "change_orders_this_quarter": 6,
+      "change_order_total_value_local": 8045000.0,
+      "safety_incidents_this_quarter": 4,
+      "resource_planned_headcount": 178,
+      "resource_actual_headcount": null,
+      "subcontractor_payment_delay_avg_days": 2,
+      "rfi_count_this_quarter": 11,
+      "rfi_avg_response_days": 4.5,
+      "weather_delay_days_this_quarter": 8,
+      "permit_status": "On Track",
+      "pm_status_narrative": "Schedule shows 18 days behind which reflects the approved design hold while the client finalizes their anchor tenant requirements. This is a client-directed pause, not a performance issue. We resume full pace on the 15th with a revised schedule.",
+      "risk_register_entries": [
+        "Material price escalation -- locked in through fixed-price contracts",
+        "Seasonal weather risk -- mitigated through schedule float"
+      ],
+      "reporting_cadence": "weekly",
+      "days_since_last_update": 7,
+      "start_date": "2025-09-22",
+      "health_category": "troubled_but_explained",
+      "ground_truth_score": 6,
+      "historical_scores": [
+        7,
+        6
+      ],
+      "regional_benchmarks": {
+        "acceptable_budget_variance": 0.1,
+        "acceptable_schedule_variance_days": 20,
+        "safety_incident_rate_per_quarter": 1.5,
+        "change_order_rate_per_quarter": 2.0,
+        "rfi_response_days": 5
+      }
+    },
+    "assessment": {
+      "health_score": 3,
+      "rule_score": 1,
+      "ai_score": 5,
+      "score_delta": 4,
+      "scoring_method": "hybrid",
+      "computed_metrics": {
+        "budget_variance_pct": 0.238,
+        "resource_utilization": null,
+        "budget_usd": 177000000.0,
+        "forecast_usd": 219130000.0
+      },
+      "rule_risk_level": "red",
+      "rule_confidence": "high",
+      "rule_escalation": "portfolio_review",
+      "rule_trend": "declining",
+      "rule_factors": {
+        "budget": {
+          "score": 6.5,
+          "status": "severe",
+          "value": 0.238,
+          "threshold": 0.1,
+          "deduction": 3.5,
+          "detail": "Budget variance +23.8% vs North America threshold +/-10%"
+        },
+        "schedule": {
+          "score": 8.5,
+          "status": "warning",
+          "value": 22,
+          "threshold": 20,
+          "deduction": 1.5,
+          "detail": "Schedule variance 22 days vs North America threshold 20 days"
+        },
+        "safety": {
+          "score": 7.5,
+          "status": "critical",
+          "value": 4,
+          "threshold": 1.5,
+          "deduction": 2.5,
+          "detail": "4 incidents vs North America benchmark 1.5/quarter"
+        },
+        "payment_delay": {
+          "score": 10.0,
+          "status": "good",
+          "value": 2,
+          "deduction": 0.0,
+          "detail": "Avg 2 day payment delay"
+        },
+        "change_orders": {
+          "score": 8.5,
+          "status": "warning",
+          "value": 6,
+          "threshold": 2.0,
+          "deduction": 1.5,
+          "detail": "6 change orders vs North America benchmark 2.0/quarter"
+        },
+        "rfi_volume": {
+          "score": 9.7,
+          "status": "watch",
+          "value": 11,
+          "deduction": 0.3,
+          "detail": "11 RFIs this quarter"
+        },
+        "data_freshness": {
+          "status": "fresh",
+          "value": 7,
+          "deduction": 0
+        }
+      },
+      "rule_flags": [
+        {
+          "type": "threshold_breach",
+          "field": "budget_variance",
+          "severity": "high",
+          "message": "Budget variance +23.8% exceeds North America threshold by 138%"
+        },
+        {
+          "type": "threshold_breach",
+          "field": "safety",
+          "severity": "high",
+          "message": "4 safety incidents -- well above North America benchmark of 1.5"
+        }
+      ],
+      "data_gaps": 0,
+      "data_quality_score": 0.9,
+      "llm_reasons": [
+        "Substantive PM narrative available for analysis",
+        "Mixed signals across metrics -- narrative needed to disambiguate",
+        "2 risk register entries need qualitative assessment"
+      ],
+      "confidence": "medium",
+      "risk_level": "yellow",
+      "escalation_level": "monitor",
+      "trend_assessment": "Stable, but leaning towards a declining trend due to the current health score being lower than the previous period's score of 6.",
+      "data_quality_flags": [
+        "Resource utilization is N/A, days since last data update is 7"
+      ],
+      "quantitative_assessment": "The project shows a significant budget variance of +23.8%, is 22 days behind schedule, and has experienced 4 safety incidents this quarter. Subcontractor payment delays and RFIs have also been concerns.",
+      "narrative_assessment": "The PM's narrative suggests that the schedule delay is due to a client-directed pause, and that the team will resume full pace shortly. However, this temporary pause still contributes to the project's overall health concerns.",
+      "cross_signal_synthesis": "While the narrative provides a reassuring explanation for the scheduled pause, the quantitative data indicates a higher level of risk, including the significant budget variance and safety incidents. This mixed signal suggests a 'yellow' risk level.",
+      "key_risk_factors": [
+        "Budget variance",
+        "Schedule delay",
+        "Safety incidents"
+      ],
+      "similar_historical_pattern": "Toronto Airport Terminal (2023), which experienced steady delivery despite supply chain pressures. The current project shares similar concerns with supply chain pressures (RFIs, subcontractor payment delays) but exhibits a higher level of risk.",
+      "recommended_actions": [
+        "Monitor the project's progress closely after the client-directed pause resumes, conduct a thorough review of the project's current scope and contingency planning to address potential risks.",
+        "Enhance communication with the client regarding their anchor tenant requirements and any impact on project progress."
+      ]
+    }
+  },
+  {
+    "project": {
+      "id": "NIG-EU-023",
+      "name": "Stockholm Water Treatment Plant",
+      "region": "Europe",
+      "city": "Stockholm",
+      "project_type": "Water Treatment Plant",
+      "phase": "Planning",
+      "currency": "EUR",
+      "fx_to_usd": 1.08,
+      "budget_local": 98000000.0,
+      "actual_spend_local": 42480000.0,
+      "budget_forecast_local": 95160000.0,
+      "schedule_planned_end": "2027-09-22",
+      "schedule_variance_days": -5,
+      "schedule_variance_reported_as": "percentage",
+      "change_orders_this_quarter": 0,
+      "change_order_total_value_local": 0.0,
+      "safety_incidents_this_quarter": 0,
+      "resource_planned_headcount": 395,
+      "resource_actual_headcount": null,
+      "subcontractor_payment_delay_avg_days": 2,
+      "rfi_count_this_quarter": 9,
+      "rfi_avg_response_days": 3.0,
+      "weather_delay_days_this_quarter": 0,
+      "permit_status": "On Track",
+      "pm_status_narrative": "Steady execution this quarter. Budget tracking is clean and forecast remains within contingency. The new safety protocols from the regional office have been well received by the site team.",
+      "risk_register_entries": [
+        "Minor permit renewal -- standard process, no concerns",
+        "Material price escalation -- locked in through fixed-price contracts"
+      ],
+      "reporting_cadence": "bi-weekly",
+      "days_since_last_update": 1,
+      "start_date": "2026-01-01",
+      "health_category": "healthy",
+      "ground_truth_score": 7,
+      "historical_scores": [
+        8,
+        7
+      ],
+      "regional_benchmarks": {
+        "acceptable_budget_variance": 0.08,
+        "acceptable_schedule_variance_days": 15,
+        "safety_incident_rate_per_quarter": 1.0,
+        "change_order_rate_per_quarter": 1.5,
+        "rfi_response_days": 4
+      }
+    },
+    "assessment": {
+      "health_score": 9,
+      "rule_score": 10,
+      "ai_score": 8,
+      "score_delta": -2,
+      "scoring_method": "hybrid",
+      "computed_metrics": {
+        "budget_variance_pct": -0.029,
+        "resource_utilization": null,
+        "budget_usd": 105840000.0,
+        "forecast_usd": 102773000.0
+      },
+      "rule_risk_level": "green",
+      "rule_confidence": "high",
+      "rule_escalation": "none",
+      "rule_trend": "improving",
+      "rule_factors": {
+        "budget": {
+          "score": 10.0,
+          "status": "good",
+          "value": -0.029,
+          "threshold": 0.08,
+          "deduction": 0.0,
+          "detail": "Budget variance -2.9% vs Europe threshold +/-8%"
+        },
+        "schedule": {
+          "score": 10.0,
+          "status": "good",
+          "value": -5,
+          "threshold": 15,
+          "deduction": 0.0,
+          "detail": "Schedule variance -5 days vs Europe threshold 15 days"
+        },
+        "safety": {
+          "score": 10.0,
+          "status": "good",
+          "value": 0,
+          "threshold": 1.0,
+          "deduction": 0.0,
+          "detail": "0 incidents vs Europe benchmark 1.0/quarter"
+        },
+        "payment_delay": {
+          "score": 10.0,
+          "status": "good",
+          "value": 2,
+          "deduction": 0.0,
+          "detail": "Avg 2 day payment delay"
+        },
+        "change_orders": {
+          "score": 10.0,
+          "status": "good",
+          "value": 0,
+          "threshold": 1.5,
+          "deduction": 0.0,
+          "detail": "0 change orders vs Europe benchmark 1.5/quarter"
+        },
+        "rfi_volume": {
+          "score": 10.0,
+          "status": "good",
+          "value": 9,
+          "deduction": 0.0,
+          "detail": "9 RFIs this quarter"
+        },
+        "data_freshness": {
+          "status": "fresh",
+          "value": 1,
+          "deduction": 0
+        }
+      },
+      "rule_flags": [],
+      "data_gaps": 0,
+      "data_quality_score": 0.9,
+      "llm_reasons": [
+        "Substantive PM narrative available for analysis",
+        "2 risk register entries need qualitative assessment"
+      ],
+      "confidence": "high",
+      "risk_level": "green",
+      "escalation_level": "none",
+      "trend_assessment": "Improving (8 -> 7 -> ? expected to rise given recent trend)",
+      "data_quality_flags": [
+        "Resource utilization data is N/A"
+      ],
+      "quantitative_assessment": "The project is tracking well within its approved budget, with a -2.9% variance. Schedule variance is minimal, with only -5 days behind. Safety incidents are zero, and change orders are zero-value.",
+      "narrative_assessment": "The PM's narrative is positive, indicating steady execution and clean budget tracking. However, there is no mention of potential risks or challenges.",
+      "cross_signal_synthesis": "While the numbers indicate a healthy project, the lack of discussion around potential risks or challenges in the PM's narrative suggests that there may be unknown issues lurking. This cross-signal suggests a need for closer monitoring.",
+      "key_risk_factors": [
+        "Budget tracking, schedule variance (small), potential material price escalation due to locked contracts"
+      ],
+      "similar_historical_pattern": "London Commercial Tower (2022) - this project completed ahead of schedule and under budget, but with no discussion on potential risks and a similar level of budget variance.",
+      "recommended_actions": [
+        "Continue bi-weekly monitoring, perform closer review of forecast and material costs, discuss and document risk management and mitigation plans"
+      ]
+    }
+  },
+  {
+    "project": {
+      "id": "NIG-NA-010",
+      "name": "Miami Highway Construction",
+      "region": "North America",
+      "city": "Miami",
+      "project_type": "Highway Construction",
+      "phase": "Commissioning",
+      "currency": "USD",
+      "fx_to_usd": 1.0,
+      "budget_local": 228800000.0,
+      "actual_spend_local": 96370000.0,
+      "budget_forecast_local": 234060000.0,
+      "schedule_planned_end": "2027-04-17",
+      "schedule_variance_days": 3,
+      "schedule_variance_reported_as": "days",
+      "change_orders_this_quarter": 2,
+      "change_order_total_value_local": 7612000.0,
+      "safety_incidents_this_quarter": 0,
+      "resource_planned_headcount": 266,
+      "resource_actual_headcount": 244,
+      "subcontractor_payment_delay_avg_days": 8,
+      "rfi_count_this_quarter": 13,
+      "rfi_avg_response_days": 5.0,
+      "weather_delay_days_this_quarter": 4,
+      "permit_status": "Delayed",
+      "pm_status_narrative": "We're working through some alternatives on the eastern foundation design after the geotech report flagged unexpected soil conditions. Team is managing, but we may need to revisit the approach if the next round of testing confirms the initial findings. Client has been understanding so far.",
+      "risk_register_entries": [
+        "Subcontractor capacity constraints possible in Q3 -- monitoring market availability",
+        "Client decision pending on Phase 2 scope -- may affect procurement timeline",
+        "Subcontractor threatening work stoppage over payment terms dispute"
+      ],
+      "reporting_cadence": "weekly",
+      "days_since_last_update": 3,
+      "start_date": "2025-02-14",
+      "health_category": "hidden_trouble",
+      "ground_truth_score": 4,
+      "historical_scores": [
+        3,
+        3
+      ],
+      "regional_benchmarks": {
+        "acceptable_budget_variance": 0.1,
+        "acceptable_schedule_variance_days": 20,
+        "safety_incident_rate_per_quarter": 1.5,
+        "change_order_rate_per_quarter": 2.0,
+        "rfi_response_days": 5
+      }
+    },
+    "assessment": {
+      "health_score": 7,
+      "rule_score": 8,
+      "ai_score": 7,
+      "score_delta": -1,
+      "scoring_method": "hybrid",
+      "computed_metrics": {
+        "budget_variance_pct": 0.023,
+        "resource_utilization": 0.9173,
+        "budget_usd": 228800000.0,
+        "forecast_usd": 234060000.0
+      },
+      "rule_risk_level": "green",
+      "rule_confidence": "high",
+      "rule_escalation": "none",
+      "rule_trend": "improving",
+      "rule_factors": {
+        "budget": {
+          "score": 10.0,
+          "status": "good",
+          "value": 0.023,
+          "threshold": 0.1,
+          "deduction": 0.0,
+          "detail": "Budget variance +2.3% vs North America threshold +/-10%"
+        },
+        "schedule": {
+          "score": 9.7,
+          "status": "good",
+          "value": 3,
+          "threshold": 20,
+          "deduction": 0.3,
+          "detail": "Schedule variance 3 days vs North America threshold 20 days"
+        },
+        "safety": {
+          "score": 10.0,
+          "status": "good",
+          "value": 0,
+          "threshold": 1.5,
+          "deduction": 0.0,
+          "detail": "0 incidents vs North America benchmark 1.5/quarter"
+        },
+        "payment_delay": {
+          "score": 9.5,
+          "status": "watch",
+          "value": 8,
+          "deduction": 0.5,
+          "detail": "Avg 8 day payment delay"
+        },
+        "resource_utilization": {
+          "score": 9.5,
+          "status": "watch",
+          "value": 0.9173,
+          "deduction": 0.5,
+          "detail": "Resource utilization at 92%"
+        },
+        "change_orders": {
+          "score": 10.0,
+          "status": "good",
+          "value": 2,
+          "threshold": 2.0,
+          "deduction": 0.0,
+          "detail": "2 change orders vs North America benchmark 2.0/quarter"
+        },
+        "rfi_volume": {
+          "score": 9.7,
+          "status": "watch",
+          "value": 13,
+          "deduction": 0.3,
+          "detail": "13 RFIs this quarter"
+        },
+        "data_freshness": {
+          "status": "fresh",
+          "value": 3,
+          "deduction": 0
+        }
+      },
+      "rule_flags": [],
+      "data_gaps": 0,
+      "data_quality_score": 1.0,
+      "llm_reasons": [
+        "Substantive PM narrative available for analysis",
+        "3 risk register entries need qualitative assessment"
+      ],
+      "confidence": "medium",
+      "risk_level": "orange",
+      "escalation_level": "monitor",
+      "trend_assessment": "stable",
+      "data_quality_flags": [
+        "days since last data update (3) may suggest incomplete reporting cadence",
+        "permit status delayed but no narrative explanation"
+      ],
+      "quantitative_assessment": "The project shows a moderate level of budget and schedule variance. The current change order rate and safety incident rate are below regional benchmarks.",
+      "narrative_assessment": "The PM's narrative indicates a potential issue with the eastern foundation design due to unexpected soil conditions, which may require a design re-approach.",
+      "cross_signal_synthesis": "While the project metrics show a relatively stable situation, the PM's language and tone suggest a growing concern that might impact the project's long-term health.",
+      "key_risk_factors": [
+        "subcontractor capacity constraints possible in Q3",
+        "unexpected soil conditions at eastern foundation design",
+        "potential changes to phase 2 scope"
+      ],
+      "similar_historical_pattern": "No strong match, but the situation might resemble the 'Houston Water Treatment' project (2023) due to the geotech issues with unexpected soil conditions.",
+      "recommended_actions": [
+        "request PM to provide detailed update on eastern foundation design risks and contingency planning",
+        "start monitoring subcontractor capacity closely ahead of Q3",
+        "liaise with client to finalize Phase 2 scope to minimize potential procurement timeline impacts"
+      ]
+    }
+  },
+  {
+    "project": {
+      "id": "NIG-ME-001",
+      "name": "Muscat Residential Complex",
+      "region": "Middle East",
+      "city": "Muscat",
+      "project_type": "Residential Complex",
+      "phase": "Planning",
+      "currency": "SAR",
+      "fx_to_usd": 0.267,
+      "budget_local": 202500000.0,
+      "actual_spend_local": 109070000.0,
+      "budget_forecast_local": 257780000.0,
+      "schedule_planned_end": "2028-05-24",
+      "schedule_variance_days": 15,
+      "schedule_variance_reported_as": "days",
+      "change_orders_this_quarter": 3,
+      "change_order_total_value_local": 8555000.0,
+      "safety_incidents_this_quarter": 2,
+      "resource_planned_headcount": 121,
+      "resource_actual_headcount": 87,
+      "subcontractor_payment_delay_avg_days": 2,
+      "rfi_count_this_quarter": 7,
+      "rfi_avg_response_days": 3.4,
+      "weather_delay_days_this_quarter": 7,
+      "permit_status": "On Track",
+      "pm_status_narrative": "Schedule shows 18 days behind which reflects the approved design hold while the client finalizes their anchor tenant requirements. This is a client-directed pause, not a performance issue. We resume full pace on the 15th with a revised schedule.",
+      "risk_register_entries": [
+        "Minor permit renewal -- standard process, no concerns",
+        "Seasonal weather risk -- mitigated through schedule float"
+      ],
+      "reporting_cadence": "monthly",
+      "days_since_last_update": 5,
+      "start_date": "2025-10-31",
+      "health_category": "troubled_but_explained",
+      "ground_truth_score": 7,
+      "historical_scores": [
+        6,
+        7
+      ],
+      "regional_benchmarks": {
+        "acceptable_budget_variance": 0.15,
+        "acceptable_schedule_variance_days": 30,
+        "safety_incident_rate_per_quarter": 2.0,
+        "change_order_rate_per_quarter": 3.0,
+        "rfi_response_days": 7
+      }
+    },
+    "assessment": {
+      "health_score": 7,
+      "rule_score": 6,
+      "ai_score": 7,
+      "score_delta": 1,
+      "scoring_method": "hybrid",
+      "computed_metrics": {
+        "budget_variance_pct": 0.273,
+        "resource_utilization": 0.719,
+        "budget_usd": 54068000.0,
+        "forecast_usd": 68827000.0
+      },
+      "rule_risk_level": "yellow",
+      "rule_confidence": "high",
+      "rule_escalation": "none",
+      "rule_trend": "declining",
+      "rule_factors": {
+        "budget": {
+          "score": 7.5,
+          "status": "critical",
+          "value": 0.273,
+          "threshold": 0.15,
+          "deduction": 2.5,
+          "detail": "Budget variance +27.3% vs Middle East threshold +/-15%"
+        },
+        "schedule": {
+          "score": 9.7,
+          "status": "good",
+          "value": 15,
+          "threshold": 30,
+          "deduction": 0.3,
+          "detail": "Schedule variance 15 days vs Middle East threshold 30 days"
+        },
+        "safety": {
+          "score": 9.5,
+          "status": "watch",
+          "value": 2,
+          "threshold": 2.0,
+          "deduction": 0.5,
+          "detail": "2 incidents vs Middle East benchmark 2.0/quarter"
+        },
+        "payment_delay": {
+          "score": 10.0,
+          "status": "good",
+          "value": 2,
+          "deduction": 0.0,
+          "detail": "Avg 2 day payment delay"
+        },
+        "resource_utilization": {
+          "score": 9.5,
+          "status": "watch",
+          "value": 0.719,
+          "deduction": 0.5,
+          "detail": "Resource utilization at 72%"
+        },
+        "change_orders": {
+          "score": 10.0,
+          "status": "good",
+          "value": 3,
+          "threshold": 3.0,
+          "deduction": 0.0,
+          "detail": "3 change orders vs Middle East benchmark 3.0/quarter"
+        },
+        "rfi_volume": {
+          "score": 10.0,
+          "status": "good",
+          "value": 7,
+          "deduction": 0.0,
+          "detail": "7 RFIs this quarter"
+        },
+        "data_freshness": {
+          "status": "fresh",
+          "value": 5,
+          "deduction": 0
+        }
+      },
+      "rule_flags": [
+        {
+          "type": "threshold_breach",
+          "field": "budget_variance",
+          "severity": "high",
+          "message": "Budget variance +27.3% exceeds Middle East threshold by 82%"
+        }
+      ],
+      "data_gaps": 0,
+      "data_quality_score": 1.0,
+      "llm_reasons": [
+        "Substantive PM narrative available for analysis",
+        "Mixed signals across metrics -- narrative needed to disambiguate",
+        "2 risk register entries need qualitative assessment"
+      ],
+      "confidence": "medium",
+      "risk_level": "yellow",
+      "escalation_level": "monitor",
+      "trend_assessment": "stable",
+      "data_quality_flags": [
+        "budget variance, schedule variance and subcontractor payment delay are slightly above the regional benchmarks but still within acceptable limits"
+      ],
+      "quantitative_assessment": "The project currently stands at a 15-day schedule variance and a 27.3% budget variance. Safety incidents are low at 2 occurrences this quarter, and change orders total 3, within the benchmark of 3 per quarter.",
+      "narrative_assessment": "The PM narrative indicates a client-directed schedule pause, emphasizing that this is not a performance issue. The tone is clear, and the language suggests a managed approach to the delay.",
+      "cross_signal_synthesis": "While the numbers show some deviations from regional benchmarks, the narrative and overall context suggest a controlled situation. The client-directed pause and proactive communication with the PM support the notion that the project is on track, despite the brief delay.",
+      "key_risk_factors": [
+        "budget variance, schedule variance, subcontractor payment delay"
+      ],
+      "similar_historical_pattern": "Riyadh Industrial Complex (2024) - like this project, it faced material cost escalations, albeit minor, which were absorbed through contingency. The outcome for Riyadh Industrial Complex was stable.",
+      "recommended_actions": [
+        "monitor change order volume and ensure client buy-in; review subcontractor performance metrics to assess their overall reliability; conduct periodic meetings with key stakeholders, including the PM and client representatives"
+      ]
+    }
+  },
+  {
+    "project": {
+      "id": "NIG-EU-022",
+      "name": "Amsterdam Power Substation",
+      "region": "Europe",
+      "city": "Amsterdam",
+      "project_type": "Power Substation",
+      "phase": "Design",
+      "currency": "EUR",
+      "fx_to_usd": 1.08,
+      "budget_local": 335500000.0,
+      "actual_spend_local": 212840000.0,
+      "budget_forecast_local": 342550000.0,
+      "schedule_planned_end": "2027-05-05",
+      "schedule_variance_days": -5,
+      "schedule_variance_reported_as": "percentage",
+      "change_orders_this_quarter": 1,
+      "change_order_total_value_local": 3377000.0,
+      "safety_incidents_this_quarter": 1,
+      "resource_planned_headcount": 302,
+      "resource_actual_headcount": 241,
+      "subcontractor_payment_delay_avg_days": 4,
+      "rfi_count_this_quarter": 4,
+      "rfi_avg_response_days": 2.0,
+      "weather_delay_days_this_quarter": 0,
+      "permit_status": "On Track",
+      "pm_status_narrative": "Steady execution this quarter. Budget tracking is clean and forecast remains within contingency. The new safety protocols from the regional office have been well received by the site team.",
+      "risk_register_entries": [
+        "Minor permit renewal -- standard process, no concerns",
+        "Material price escalation -- locked in through fixed-price contracts"
+      ],
+      "reporting_cadence": "bi-weekly",
+      "days_since_last_update": 5,
+      "start_date": "2025-05-07",
+      "health_category": "healthy",
+      "ground_truth_score": 9,
+      "historical_scores": [
+        10,
+        10
+      ],
+      "regional_benchmarks": {
+        "acceptable_budget_variance": 0.08,
+        "acceptable_schedule_variance_days": 15,
+        "safety_incident_rate_per_quarter": 1.0,
+        "change_order_rate_per_quarter": 1.5,
+        "rfi_response_days": 4
+      }
+    },
+    "assessment": {
+      "health_score": 9,
+      "rule_score": 10,
+      "ai_score": 8,
+      "score_delta": -2,
+      "scoring_method": "hybrid",
+      "computed_metrics": {
+        "budget_variance_pct": 0.021,
+        "resource_utilization": 0.798,
+        "budget_usd": 362340000.0,
+        "forecast_usd": 369954000.0
+      },
+      "rule_risk_level": "green",
+      "rule_confidence": "high",
+      "rule_escalation": "none",
+      "rule_trend": "stable",
+      "rule_factors": {
+        "budget": {
+          "score": 10.0,
+          "status": "good",
+          "value": 0.021,
+          "threshold": 0.08,
+          "deduction": 0.0,
+          "detail": "Budget variance +2.1% vs Europe threshold +/-8%"
+        },
+        "schedule": {
+          "score": 10.0,
+          "status": "good",
+          "value": -5,
+          "threshold": 15,
+          "deduction": 0.0,
+          "detail": "Schedule variance -5 days vs Europe threshold 15 days"
+        },
+        "safety": {
+          "score": 9.5,
+          "status": "watch",
+          "value": 1,
+          "threshold": 1.0,
+          "deduction": 0.5,
+          "detail": "1 incidents vs Europe benchmark 1.0/quarter"
+        },
+        "payment_delay": {
+          "score": 10.0,
+          "status": "good",
+          "value": 4,
+          "deduction": 0.0,
+          "detail": "Avg 4 day payment delay"
+        },
+        "resource_utilization": {
+          "score": 10.0,
+          "status": "good",
+          "value": 0.798,
+          "deduction": 0.0,
+          "detail": "Resource utilization at 80%"
+        },
+        "change_orders": {
+          "score": 10.0,
+          "status": "good",
+          "value": 1,
+          "threshold": 1.5,
+          "deduction": 0.0,
+          "detail": "1 change orders vs Europe benchmark 1.5/quarter"
+        },
+        "rfi_volume": {
+          "score": 10.0,
+          "status": "good",
+          "value": 4,
+          "deduction": 0.0,
+          "detail": "4 RFIs this quarter"
+        },
+        "data_freshness": {
+          "status": "fresh",
+          "value": 5,
+          "deduction": 0
+        }
+      },
+      "rule_flags": [],
+      "data_gaps": 0,
+      "data_quality_score": 1.0,
+      "llm_reasons": [
+        "Substantive PM narrative available for analysis",
+        "2 risk register entries need qualitative assessment"
+      ],
+      "confidence": "medium",
+      "risk_level": "yellow",
+      "escalation_level": "monitor",
+      "trend_assessment": "stable",
+      "data_quality_flags": [
+        "Some risk register entries may have limited detail, but do not seem to have a significant impact"
+      ],
+      "quantitative_assessment": "The project is experiencing a manageable budget variance of 2.1%, but a concerning schedule variance of -5 days behind, suggesting some delays.",
+      "narrative_assessment": "The PM's narrative signals steady execution, with a focus on safety and budget control, which contradicts some quantitative indicators of schedule pressure.",
+      "cross_signal_synthesis": "While the project is not exhibiting alarmingly low numbers, the discrepancy between the narrative and some quantitative metrics suggests that there may be undetected issues.",
+      "key_risk_factors": [
+        "Schedule pressure",
+        "Subcontractor payment delays",
+        "Possible emerging design or quality issues"
+      ],
+      "similar_historical_pattern": "The project resembles Amsterdam Bridge Rehab (2022), which was delivered ahead of schedule and under budget, despite initial concerns that were ultimately resolved through effective project management.",
+      "recommended_actions": [
+        "Closely monitor schedule performance and payment timelines to detect and mitigate potential issues before they escalate",
+        "Enhance communication and collaboration with subcontractors to prevent delays",
+        "Schedule regular reviews to ensure project is on track to meet its revised schedule"
+      ]
+    }
+  },
+  {
+    "project": {
+      "id": "NIG-NA-029",
+      "name": "Phoenix Pipeline Installation",
+      "region": "North America",
+      "city": "Phoenix",
+      "project_type": "Pipeline Installation",
+      "phase": "Planning",
+      "currency": "USD",
+      "fx_to_usd": 1.0,
+      "budget_local": 449700000.0,
+      "actual_spend_local": 218230000.0,
+      "budget_forecast_local": 604400000.0,
+      "schedule_planned_end": "2026-03-21",
+      "schedule_variance_days": 26,
+      "schedule_variance_reported_as": "days",
+      "change_orders_this_quarter": 7,
+      "change_order_total_value_local": 48676000.0,
+      "safety_incidents_this_quarter": 3,
+      "resource_planned_headcount": 149,
+      "resource_actual_headcount": 108,
+      "subcontractor_payment_delay_avg_days": 11,
+      "rfi_count_this_quarter": 25,
+      "rfi_avg_response_days": 10.6,
+      "weather_delay_days_this_quarter": 10,
+      "permit_status": "Delayed",
+      "pm_status_narrative": "[No narrative provided]",
+      "risk_register_entries": [
+        "Design coordination gaps between structural and MEP -- unresolved for 3 weeks",
+        "Subcontractor threatening work stoppage over payment terms dispute",
+        "Key personnel transition planned -- knowledge transfer in progress"
+      ],
+      "reporting_cadence": "weekly",
+      "days_since_last_update": 29,
+      "start_date": "2025-02-16",
+      "health_category": "clearly_troubled",
+      "ground_truth_score": 3,
+      "historical_scores": [
+        3,
+        2
+      ],
+      "regional_benchmarks": {
+        "acceptable_budget_variance": 0.1,
+        "acceptable_schedule_variance_days": 20,
+        "safety_incident_rate_per_quarter": 1.5,
+        "change_order_rate_per_quarter": 2.0,
+        "rfi_response_days": 5
+      }
+    },
+    "assessment": {
+      "health_score": 1,
+      "rule_score": 1,
+      "ai_score": null,
+      "score_delta": null,
+      "scoring_method": "rules_only",
+      "computed_metrics": {
+        "budget_variance_pct": 0.344,
+        "resource_utilization": 0.7248,
+        "budget_usd": 449700000.0,
+        "forecast_usd": 604400000.0
+      },
+      "rule_risk_level": "red",
+      "rule_confidence": "high",
+      "rule_escalation": "portfolio_review",
+      "rule_trend": "declining",
+      "rule_factors": {
+        "budget": {
+          "score": 6.5,
+          "status": "severe",
+          "value": 0.344,
+          "threshold": 0.1,
+          "deduction": 3.5,
+          "detail": "Budget variance +34.4% vs North America threshold +/-10%"
+        },
+        "schedule": {
+          "score": 8.5,
+          "status": "warning",
+          "value": 26,
+          "threshold": 20,
+          "deduction": 1.5,
+          "detail": "Schedule variance 26 days vs North America threshold 20 days"
+        },
+        "safety": {
+          "score": 8.5,
+          "status": "warning",
+          "value": 3,
+          "threshold": 1.5,
+          "deduction": 1.5,
+          "detail": "3 incidents vs North America benchmark 1.5/quarter"
+        },
+        "payment_delay": {
+          "score": 8.5,
+          "status": "warning",
+          "value": 11,
+          "deduction": 1.5,
+          "detail": "Avg 11 day payment delay"
+        },
+        "resource_utilization": {
+          "score": 9.5,
+          "status": "watch",
+          "value": 0.7248,
+          "deduction": 0.5,
+          "detail": "Resource utilization at 72%"
+        },
+        "change_orders": {
+          "score": 8.5,
+          "status": "warning",
+          "value": 7,
+          "threshold": 2.0,
+          "deduction": 1.5,
+          "detail": "7 change orders vs North America benchmark 2.0/quarter"
+        },
+        "rfi_volume": {
+          "score": 9.2,
+          "status": "warning",
+          "value": 25,
+          "deduction": 0.8,
+          "detail": "25 RFIs this quarter"
+        },
+        "data_freshness": {
+          "status": "stale",
+          "value": 29,
+          "deduction": 0.5
+        }
+      },
+      "rule_flags": [
+        {
+          "type": "threshold_breach",
+          "field": "budget_variance",
+          "severity": "high",
+          "message": "Budget variance +34.4% exceeds North America threshold by 244%"
+        },
+        {
+          "type": "data_staleness",
+          "field": "last_update",
+          "severity": "high",
+          "message": "Data is 29 days old -- score reliability reduced"
+        },
+        {
+          "type": "leading_indicator",
+          "field": "rfi_volume",
+          "severity": "medium",
+          "message": "Elevated RFI volume (25) may indicate design coordination issues"
+        }
+      ],
+      "data_gaps": 0,
+      "data_quality_score": 1.0,
+      "llm_reasons": [
+        "No substantive narrative -- rule score sufficient"
+      ],
+      "confidence": "high",
+      "risk_level": "red",
+      "escalation_level": "portfolio_review",
+      "trend_assessment": "declining",
+      "data_quality_flags": [],
+      "quantitative_assessment": "",
+      "narrative_assessment": "",
+      "cross_signal_synthesis": "",
+      "key_risk_factors": [
+        "Budget variance +34.4% exceeds North America threshold by 244%",
+        "Data is 29 days old -- score reliability reduced",
+        "Elevated RFI volume (25) may indicate design coordination issues"
+      ],
+      "similar_historical_pattern": "",
+      "recommended_actions": []
+    }
+  },
+  {
+    "project": {
+      "id": "NIG-ME-027",
+      "name": "Doha Residential Complex",
+      "region": "Middle East",
+      "city": "Doha",
+      "project_type": "Residential Complex",
+      "phase": "Late Construction",
+      "currency": "SAR",
+      "fx_to_usd": 0.267,
+      "budget_local": 347700000.0,
+      "actual_spend_local": 142150000.0,
+      "budget_forecast_local": 434620000.0,
+      "schedule_planned_end": "2026-10-17",
+      "schedule_variance_days": 19,
+      "schedule_variance_reported_as": "days",
+      "change_orders_this_quarter": 5,
+      "change_order_total_value_local": 14650000.0,
+      "safety_incidents_this_quarter": 4,
+      "resource_planned_headcount": 256,
+      "resource_actual_headcount": null,
+      "subcontractor_payment_delay_avg_days": 0,
+      "rfi_count_this_quarter": 12,
+      "rfi_avg_response_days": 7,
+      "weather_delay_days_this_quarter": 3,
+      "permit_status": "On Track",
+      "pm_status_narrative": "Resource utilization dropped to 72% this month. This is planned demobilization between Phase 1 completion and Phase 2 mobilization. Team is using the gap for training and equipment maintenance. Phase 2 crew arrives next Monday.",
+      "risk_register_entries": [
+        "Seasonal weather risk -- mitigated through schedule float",
+        "Material price escalation -- locked in through fixed-price contracts"
+      ],
+      "reporting_cadence": "monthly",
+      "days_since_last_update": 1,
+      "start_date": "2025-06-08",
+      "health_category": "troubled_but_explained",
+      "ground_truth_score": 6,
+      "historical_scores": [
+        6,
+        6
+      ],
+      "regional_benchmarks": {
+        "acceptable_budget_variance": 0.15,
+        "acceptable_schedule_variance_days": 30,
+        "safety_incident_rate_per_quarter": 2.0,
+        "change_order_rate_per_quarter": 3.0,
+        "rfi_response_days": 7
+      }
+    },
+    "assessment": {
+      "health_score": 5,
+      "rule_score": 4,
+      "ai_score": 6,
+      "score_delta": 2,
+      "scoring_method": "hybrid",
+      "computed_metrics": {
+        "budget_variance_pct": 0.25,
+        "resource_utilization": null,
+        "budget_usd": 92836000.0,
+        "forecast_usd": 116044000.0
+      },
+      "rule_risk_level": "orange",
+      "rule_confidence": "high",
+      "rule_escalation": "regional_director",
+      "rule_trend": "declining",
+      "rule_factors": {
+        "budget": {
+          "score": 7.5,
+          "status": "critical",
+          "value": 0.25,
+          "threshold": 0.15,
+          "deduction": 2.5,
+          "detail": "Budget variance +25.0% vs Middle East threshold +/-15%"
+        },
+        "schedule": {
+          "score": 9.2,
+          "status": "watch",
+          "value": 19,
+          "threshold": 30,
+          "deduction": 0.8,
+          "detail": "Schedule variance 19 days vs Middle East threshold 30 days"
+        },
+        "safety": {
+          "score": 8.5,
+          "status": "warning",
+          "value": 4,
+          "threshold": 2.0,
+          "deduction": 1.5,
+          "detail": "4 incidents vs Middle East benchmark 2.0/quarter"
+        },
+        "payment_delay": {
+          "score": 10.0,
+          "status": "good",
+          "value": 0,
+          "deduction": 0.0,
+          "detail": "Avg 0 day payment delay"
+        },
+        "change_orders": {
+          "score": 9.5,
+          "status": "watch",
+          "value": 5,
+          "threshold": 3.0,
+          "deduction": 0.5,
+          "detail": "5 change orders vs Middle East benchmark 3.0/quarter"
+        },
+        "rfi_volume": {
+          "score": 9.7,
+          "status": "watch",
+          "value": 12,
+          "deduction": 0.3,
+          "detail": "12 RFIs this quarter"
+        },
+        "data_freshness": {
+          "status": "fresh",
+          "value": 1,
+          "deduction": 0
+        }
+      },
+      "rule_flags": [
+        {
+          "type": "threshold_breach",
+          "field": "budget_variance",
+          "severity": "high",
+          "message": "Budget variance +25.0% exceeds Middle East threshold by 67%"
+        }
+      ],
+      "data_gaps": 0,
+      "data_quality_score": 0.9,
+      "llm_reasons": [
+        "Substantive PM narrative available for analysis",
+        "Mixed signals across metrics -- narrative needed to disambiguate",
+        "2 risk register entries need qualitative assessment"
+      ],
+      "confidence": "medium",
+      "risk_level": "yellow",
+      "escalation_level": "monitor",
+      "trend_assessment": "stable",
+      "data_quality_flags": [],
+      "quantitative_assessment": "This project is experiencing a budget variance of +25% and is 19 days behind schedule, with a resource utilization of 72%. The safety incident rate is 1 per month, which is slightly higher than the benchmark of 2.0.",
+      "narrative_assessment": "The PM's narrative suggests that the resource utilization drop is planned for training and equipment maintenance, and Phase 2 crew deployment is imminent, reducing potential risks. The tone appears to be proactive and organized.",
+      "cross_signal_synthesis": "Combining the quantitative data with the PM's narrative, the project appears to be experiencing some challenges but is actively managing them. The planned demobilization of Phase 1 crew and training of Phase 2 crew may contribute to the short-term decline in resource utilization.",
+      "key_risk_factors": [
+        "Budget and schedule risks due to high variance and delays",
+        "Possible future subcontractor payment delay risks due to current payment performance"
+      ],
+      "similar_historical_pattern": "This project's historical pattern resembles the 'Dubai Highway Extension (2023)' project, which also experienced budget and schedule delays due to subcontractor disputes starting in month 6.",
+      "recommended_actions": [
+        "Monitor the project closely to prevent further delays and budget overrun",
+        "Review subcontractor performance to ensure timely payment and prevent potential walk-offs",
+        "Review the Phase 2 deployment plan to ensure it aligns with the project's overall schedule and budget"
+      ]
+    }
+  },
+  {
+    "project": {
+      "id": "NIG-ME-024",
+      "name": "Abu Dhabi Highway Construction",
+      "region": "Middle East",
+      "city": "Abu Dhabi",
+      "project_type": "Highway Construction",
+      "phase": "Commissioning",
+      "currency": "SAR",
+      "fx_to_usd": 0.267,
+      "budget_local": 484800000.0,
+      "actual_spend_local": 274990000.0,
+      "budget_forecast_local": 604060000.0,
+      "schedule_planned_end": "2028-09-13",
+      "schedule_variance_days": 38,
+      "schedule_variance_reported_as": "days",
+      "change_orders_this_quarter": 4,
+      "change_order_total_value_local": 24760000.0,
+      "safety_incidents_this_quarter": 4,
+      "resource_planned_headcount": 257,
+      "resource_actual_headcount": 172,
+      "subcontractor_payment_delay_avg_days": 10,
+      "rfi_count_this_quarter": 15,
+      "rfi_avg_response_days": 10.8,
+      "weather_delay_days_this_quarter": 10,
+      "permit_status": "At Risk",
+      "pm_status_narrative": "I need to be direct -- this project is under significant pressure. We've lost our lead structural engineer, the concrete supplier has notified us of a 4-week delay, and the client has added scope without agreeing to a timeline extension. I need support from the regional office.",
+      "risk_register_entries": [
+        "Subcontractor threatening work stoppage over payment terms dispute",
+        "Client relationship deteriorating -- escalation calls now weekly",
+        "Key personnel transition planned -- knowledge transfer in progress"
+      ],
+      "reporting_cadence": "monthly",
+      "days_since_last_update": 33,
+      "start_date": "2025-10-02",
+      "health_category": "clearly_troubled",
+      "ground_truth_score": 3,
+      "historical_scores": [
+        4,
+        4
+      ],
+      "regional_benchmarks": {
+        "acceptable_budget_variance": 0.15,
+        "acceptable_schedule_variance_days": 30,
+        "safety_incident_rate_per_quarter": 2.0,
+        "change_order_rate_per_quarter": 3.0,
+        "rfi_response_days": 7
+      }
+    },
+    "assessment": {
+      "health_score": 2,
+      "rule_score": 2,
+      "ai_score": 2,
+      "score_delta": 0,
+      "scoring_method": "hybrid",
+      "computed_metrics": {
+        "budget_variance_pct": 0.246,
+        "resource_utilization": 0.6693,
+        "budget_usd": 129442000.0,
+        "forecast_usd": 161284000.0
+      },
+      "rule_risk_level": "red",
+      "rule_confidence": "high",
+      "rule_escalation": "portfolio_review",
+      "rule_trend": "declining",
+      "rule_factors": {
+        "budget": {
+          "score": 7.5,
+          "status": "critical",
+          "value": 0.246,
+          "threshold": 0.15,
+          "deduction": 2.5,
+          "detail": "Budget variance +24.6% vs Middle East threshold +/-15%"
+        },
+        "schedule": {
+          "score": 8.5,
+          "status": "warning",
+          "value": 38,
+          "threshold": 30,
+          "deduction": 1.5,
+          "detail": "Schedule variance 38 days vs Middle East threshold 30 days"
+        },
+        "safety": {
+          "score": 8.5,
+          "status": "warning",
+          "value": 4,
+          "threshold": 2.0,
+          "deduction": 1.5,
+          "detail": "4 incidents vs Middle East benchmark 2.0/quarter"
+        },
+        "payment_delay": {
+          "score": 9.5,
+          "status": "watch",
+          "value": 10,
+          "deduction": 0.5,
+          "detail": "Avg 10 day payment delay"
+        },
+        "resource_utilization": {
+          "score": 9.5,
+          "status": "watch",
+          "value": 0.6693,
+          "deduction": 0.5,
+          "detail": "Resource utilization at 67%"
+        },
+        "change_orders": {
+          "score": 9.5,
+          "status": "watch",
+          "value": 4,
+          "threshold": 3.0,
+          "deduction": 0.5,
+          "detail": "4 change orders vs Middle East benchmark 3.0/quarter"
+        },
+        "rfi_volume": {
+          "score": 9.7,
+          "status": "watch",
+          "value": 15,
+          "deduction": 0.3,
+          "detail": "15 RFIs this quarter"
+        },
+        "data_freshness": {
+          "status": "stale",
+          "value": 33,
+          "deduction": 0.5
+        }
+      },
+      "rule_flags": [
+        {
+          "type": "threshold_breach",
+          "field": "budget_variance",
+          "severity": "high",
+          "message": "Budget variance +24.6% exceeds Middle East threshold by 64%"
+        },
+        {
+          "type": "data_staleness",
+          "field": "last_update",
+          "severity": "high",
+          "message": "Data is 33 days old -- score reliability reduced"
+        }
+      ],
+      "data_gaps": 0,
+      "data_quality_score": 1.0,
+      "llm_reasons": [
+        "Substantive PM narrative available for analysis",
+        "3 risk register entries need qualitative assessment"
+      ],
+      "confidence": "medium",
+      "risk_level": "orange",
+      "escalation_level": "portfolio_review",
+      "trend_assessment": "declining",
+      "data_quality_flags": [],
+      "quantitative_assessment": "The project is experiencing significant budget and schedule variances, with an alarming 24.6% EAC vs BAC and 38 days of schedule delay, respectively.",
+      "narrative_assessment": "The PM's narrative conveys a sense of urgency and pressure, highlighting the loss of a key engineer, a concrete supplier delay, and added scope without a timeline extension, indicating a project under significant risk.",
+      "cross_signal_synthesis": "The project's numbers and narrative paint a picture of a deteriorating project with multiple warning signs, including budget and schedule issues, lack of key personnel, and a strained client relationship.",
+      "key_risk_factors": [
+        "Budget overruns",
+        "Schedule delays",
+        "Loss of key personnel"
+      ],
+      "similar_historical_pattern": "Abu Dhabi Pipeline (2023) has a similar pattern of significant budget and schedule overruns due to payment delays, which cascaded into subcontractor walk-offs.",
+      "recommended_actions": [
+        "Immediate regional office support and escalation; re-evaluate subcontractor relationships; assess potential scope changes and adjust project timelines as necessary"
+      ]
+    }
+  },
+  {
+    "project": {
+      "id": "NIG-NA-025",
+      "name": "Phoenix Airport Terminal",
+      "region": "North America",
+      "city": "Phoenix",
+      "project_type": "Airport Terminal",
+      "phase": "Design",
+      "currency": "USD",
+      "fx_to_usd": 1.0,
+      "budget_local": 246300000.0,
+      "actual_spend_local": null,
+      "budget_forecast_local": null,
+      "schedule_planned_end": "2027-05-09",
+      "schedule_variance_days": 0,
+      "schedule_variance_reported_as": "days",
+      "change_orders_this_quarter": 2,
+      "change_order_total_value_local": 2760000.0,
+      "safety_incidents_this_quarter": 0,
+      "resource_planned_headcount": 255,
+      "resource_actual_headcount": 209,
+      "subcontractor_payment_delay_avg_days": 3,
+      "rfi_count_this_quarter": 9,
+      "rfi_avg_response_days": 3.3,
+      "weather_delay_days_this_quarter": 3,
+      "permit_status": "On Track",
+      "pm_status_narrative": "Milestone 4 completed two days ahead of schedule. Resource utilization is optimal and we've built a small buffer. The team has proactively identified and mitigated a potential permit delay for Phase 3.",
+      "risk_register_entries": [
+        "Minor permit renewal -- standard process, no concerns",
+        "Seasonal weather risk -- mitigated through schedule float"
+      ],
+      "reporting_cadence": "weekly",
+      "days_since_last_update": 99,
+      "start_date": "2025-06-07",
+      "health_category": "healthy",
+      "ground_truth_score": 9,
+      "historical_scores": [
+        10,
+        10
+      ],
+      "regional_benchmarks": {
+        "acceptable_budget_variance": 0.1,
+        "acceptable_schedule_variance_days": 20,
+        "safety_incident_rate_per_quarter": 1.5,
+        "change_order_rate_per_quarter": 2.0,
+        "rfi_response_days": 5
+      }
+    },
+    "assessment": {
+      "health_score": 9,
+      "rule_score": 10,
+      "ai_score": 8,
+      "score_delta": -2,
+      "scoring_method": "hybrid",
+      "computed_metrics": {
+        "budget_variance_pct": null,
+        "resource_utilization": 0.8196,
+        "budget_usd": 246300000.0,
+        "forecast_usd": null
+      },
+      "rule_risk_level": "green",
+      "rule_confidence": "high",
+      "rule_escalation": "none",
+      "rule_trend": "stable",
+      "rule_factors": {
+        "budget": {
+          "score": null,
+          "status": "no_data",
+          "detail": "Budget variance unavailable"
+        },
+        "schedule": {
+          "score": 10.0,
+          "status": "good",
+          "value": 0,
+          "threshold": 20,
+          "deduction": 0.0,
+          "detail": "Schedule variance 0 days vs North America threshold 20 days"
+        },
+        "safety": {
+          "score": 10.0,
+          "status": "good",
+          "value": 0,
+          "threshold": 1.5,
+          "deduction": 0.0,
+          "detail": "0 incidents vs North America benchmark 1.5/quarter"
+        },
+        "payment_delay": {
+          "score": 10.0,
+          "status": "good",
+          "value": 3,
+          "deduction": 0.0,
+          "detail": "Avg 3 day payment delay"
+        },
+        "resource_utilization": {
+          "score": 10.0,
+          "status": "good",
+          "value": 0.8196,
+          "deduction": 0.0,
+          "detail": "Resource utilization at 82%"
+        },
+        "change_orders": {
+          "score": 10.0,
+          "status": "good",
+          "value": 2,
+          "threshold": 2.0,
+          "deduction": 0.0,
+          "detail": "2 change orders vs North America benchmark 2.0/quarter"
+        },
+        "rfi_volume": {
+          "score": 10.0,
+          "status": "good",
+          "value": 9,
+          "deduction": 0.0,
+          "detail": "9 RFIs this quarter"
+        },
+        "data_freshness": {
+          "status": "stale",
+          "value": 99,
+          "deduction": 0.5
+        }
+      },
+      "rule_flags": [
+        {
+          "type": "data_gap",
+          "field": "budget_variance",
+          "severity": "high",
+          "message": "Cannot assess budget health -- data missing"
+        },
+        {
+          "type": "data_staleness",
+          "field": "last_update",
+          "severity": "high",
+          "message": "Data is 99 days old -- score reliability reduced"
+        }
+      ],
+      "data_gaps": 1,
+      "data_quality_score": 0.9,
+      "llm_reasons": [
+        "Substantive PM narrative available for analysis",
+        "2 risk register entries need qualitative assessment",
+        "Data gaps present -- narrative may fill missing context"
+      ],
+      "confidence": "medium",
+      "risk_level": "green",
+      "escalation_level": "monitor",
+      "trend_assessment": "stable",
+      "data_quality_flags": [
+        "Days Since Last Data Update: 99 (weekly reporting cadence)"
+      ],
+      "quantitative_assessment": "The project is currently on track budget-wise, and while safety incidents are zero, the schedule variance is neutral as the project is only 2 days ahead of schedule. Resource utilization is near optimal.",
+      "narrative_assessment": "The PM's narrative is positive, with completed milestones and proactive management of permit renewal and weather risks. However, there is a hint of proactive management indicating potential risks might be creeping in.",
+      "cross_signal_synthesis": "While the numbers look good, the PM's proactive tone and the potential permit renewal and weather risks signal that the project might be better off with more contingency planning and risk mitigation strategies.",
+      "key_risk_factors": [
+        "Subcontractor payment delay",
+        "RFIs and potential permit delays"
+      ],
+      "similar_historical_pattern": "Toronto Airport Terminal (2023) - a similar story with steady delivery during supply chain pressures, but note the slight schedule variance and ongoing risk management",
+      "recommended_actions": [
+        "Strengthen risk monitoring and early warning systems for potential permit delays and supply chain disruptions",
+        "Enhance subcontractor management and communication to mitigate payment delays"
+      ]
+    }
+  }
+]

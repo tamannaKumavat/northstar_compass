@@ -1,0 +1,134 @@
+[
+  {
+    "month": 1,
+    "overall_mae": 0.87,
+    "false_positive_rate": 0.069,
+    "false_negative_rate": 0.047,
+    "within_1_rate": 0.706,
+    "regional_mae": {
+      "North America": 0.87,
+      "Europe": 0.96,
+      "Middle East": 1.22
+    },
+    "category_mae": {
+      "healthy": 0.7,
+      "hidden_trouble": 1.31,
+      "troubled_but_explained": 1.13,
+      "clearly_troubled": 0.79
+    },
+    "feedback_rate": 0.54,
+    "feedback_agreement_rate": 0.755,
+    "avg_latency_seconds": 3.6,
+    "total_projects_scored": 33
+  },
+  {
+    "month": 2,
+    "overall_mae": 0.97,
+    "false_positive_rate": 0.137,
+    "false_negative_rate": 0.075,
+    "within_1_rate": 0.625,
+    "regional_mae": {
+      "North America": 0.97,
+      "Europe": 1.07,
+      "Middle East": 1.36
+    },
+    "category_mae": {
+      "healthy": 0.78,
+      "hidden_trouble": 1.46,
+      "troubled_but_explained": 1.26,
+      "clearly_troubled": 0.87
+    },
+    "feedback_rate": 0.494,
+    "feedback_agreement_rate": 0.727,
+    "avg_latency_seconds": 3.9,
+    "total_projects_scored": 36
+  },
+  {
+    "month": 3,
+    "overall_mae": 1.06,
+    "false_positive_rate": 0.139,
+    "false_negative_rate": 0.1,
+    "within_1_rate": 0.549,
+    "regional_mae": {
+      "North America": 1.06,
+      "Europe": 1.17,
+      "Middle East": 1.48
+    },
+    "category_mae": {
+      "healthy": 0.85,
+      "hidden_trouble": 1.59,
+      "troubled_but_explained": 1.38,
+      "clearly_troubled": 0.95
+    },
+    "feedback_rate": 0.397,
+    "feedback_agreement_rate": 0.68,
+    "avg_latency_seconds": 4.8,
+    "total_projects_scored": 39
+  },
+  {
+    "month": 4,
+    "overall_mae": 1.06,
+    "false_positive_rate": 0.176,
+    "false_negative_rate": 0.123,
+    "within_1_rate": 0.508,
+    "regional_mae": {
+      "North America": 1.06,
+      "Europe": 1.16,
+      "Middle East": 1.48
+    },
+    "category_mae": {
+      "healthy": 0.85,
+      "hidden_trouble": 1.58,
+      "troubled_but_explained": 1.37,
+      "clearly_troubled": 0.95
+    },
+    "feedback_rate": 0.375,
+    "feedback_agreement_rate": 0.614,
+    "avg_latency_seconds": 4.7,
+    "total_projects_scored": 42
+  },
+  {
+    "month": 5,
+    "overall_mae": 1.08,
+    "false_positive_rate": 0.229,
+    "false_negative_rate": 0.136,
+    "within_1_rate": 0.448,
+    "regional_mae": {
+      "North America": 1.08,
+      "Europe": 1.19,
+      "Middle East": 1.51
+    },
+    "category_mae": {
+      "healthy": 0.86,
+      "hidden_trouble": 1.62,
+      "troubled_but_explained": 1.41,
+      "clearly_troubled": 0.97
+    },
+    "feedback_rate": 0.22,
+    "feedback_agreement_rate": 0.594,
+    "avg_latency_seconds": 5.4,
+    "total_projects_scored": 45
+  },
+  {
+    "month": 6,
+    "overall_mae": 1.26,
+    "false_positive_rate": 0.221,
+    "false_negative_rate": 0.168,
+    "within_1_rate": 0.37,
+    "regional_mae": {
+      "North America": 1.26,
+      "Europe": 1.39,
+      "Middle East": 1.77
+    },
+    "category_mae": {
+      "healthy": 1.01,
+      "hidden_trouble": 1.89,
+      "troubled_but_explained": 1.64,
+      "clearly_troubled": 1.14
+    },
+    "feedback_rate": 0.156,
+    "feedback_agreement_rate": 0.538,
+    "avg_latency_seconds": 5.8,
+    "total_projects_scored": 48
+  }
+]

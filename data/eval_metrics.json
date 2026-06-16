@@ -1,0 +1,79 @@
+{
+  "timestamp": "2026-06-16T00:13:01.682337",
+  "total_projects": 30,
+  "valid_scores": 30,
+  "overall": {
+    "exact_match_rate": 0.2,
+    "within_1_rate": 0.6,
+    "within_2_rate": 0.833,
+    "mean_absolute_error": 1.4,
+    "false_positive_rate": 0.267,
+    "false_negative_rate": 0.077
+  },
+  "by_region": {
+    "North America": {
+      "count": 12,
+      "mean_abs_error": 1.42,
+      "within_1": 0.5,
+      "within_2": 0.83
+    },
+    "Europe": {
+      "count": 8,
+      "mean_abs_error": 1.75,
+      "within_1": 0.5,
+      "within_2": 0.75
+    },
+    "Middle East": {
+      "count": 10,
+      "mean_abs_error": 1.1,
+      "within_1": 0.8,
+      "within_2": 0.9
+    }
+  },
+  "by_category": {
+    "healthy": {
+      "count": 10,
+      "mean_abs_error": 0.9,
+      "within_1": 0.7,
+      "avg_ai_score": 8.7,
+      "avg_truth_score": 8.0
+    },
+    "hidden_trouble": {
+      "count": 6,
+      "mean_abs_error": 2.17,
+      "within_1": 0.17,
+      "avg_ai_score": 6.7,
+      "avg_truth_score": 4.5
+    },
+    "troubled_but_explained": {
+      "count": 5,
+      "mean_abs_error": 1.8,
+      "within_1": 0.6,
+      "avg_ai_score": 4.8,
+      "avg_truth_score": 6.6
+    },
+    "clearly_troubled": {
+      "count": 9,
+      "mean_abs_error": 1.22,
+      "within_1": 0.78,
+      "avg_ai_score": 2.4,
+      "avg_truth_score": 3.0
+    }
+  },
+  "by_confidence": {
+    "high": {
+      "count": 9,
+      "mean_abs_error": 1.67
+    },
+    "medium": {
+      "count": 21,
+      "mean_abs_error": 1.29
+    }
+  },
+  "latency": {
+    "mean_seconds": 76.51,
+    "p50_seconds": 8.06,
+    "p95_seconds": 18.99,
+    "max_seconds": 12893.19
+  }
+}

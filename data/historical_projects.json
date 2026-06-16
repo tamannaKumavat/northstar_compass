@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Dubai Highway Extension (2023)",
+    "type": "Highway Construction",
+    "region": "Middle East",
+    "final_budget_variance": 0.22,
+    "final_schedule_variance_days": 45,
+    "outcome": "Over budget due to subcontractor disputes starting month 6"
+  },
+  {
+    "name": "London Commercial Tower (2022)",
+    "type": "Commercial Building",
+    "region": "Europe",
+    "final_budget_variance": 0.04,
+    "final_schedule_variance_days": -5,
+    "outcome": "Completed ahead of schedule and under budget"
+  },
+  {
+    "name": "Houston Water Treatment (2023)",
+    "type": "Water Treatment Plant",
+    "region": "North America",
+    "final_budget_variance": 0.31,
+    "final_schedule_variance_days": 60,
+    "outcome": "Major redesign required after geotech issues in month 4"
+  },
+  {
+    "name": "Munich Rail Station (2022)",
+    "type": "Rail Extension",
+    "region": "Europe",
+    "final_budget_variance": 0.07,
+    "final_schedule_variance_days": 10,
+    "outcome": "Minor delays from permit issues, well managed"
+  },
+  {
+    "name": "Riyadh Industrial Complex (2024)",
+    "type": "Industrial Facility",
+    "region": "Middle East",
+    "final_budget_variance": 0.18,
+    "final_schedule_variance_days": 30,
+    "outcome": "Material cost escalation absorbed most contingency"
+  },
+  {
+    "name": "Toronto Airport Terminal (2023)",
+    "type": "Airport Terminal",
+    "region": "North America",
+    "final_budget_variance": 0.09,
+    "final_schedule_variance_days": 15,
+    "outcome": "Steady delivery despite supply chain pressures"
+  },
+  {
+    "name": "Amsterdam Bridge Rehab (2022)",
+    "type": "Bridge Rehabilitation",
+    "region": "Europe",
+    "final_budget_variance": -0.02,
+    "final_schedule_variance_days": -10,
+    "outcome": "Excellent execution, became internal benchmark"
+  },
+  {
+    "name": "Abu Dhabi Pipeline (2023)",
+    "type": "Pipeline Installation",
+    "region": "Middle East",
+    "final_budget_variance": 0.4,
+    "final_schedule_variance_days": 90,
+    "outcome": "Payment delays cascaded into subcontractor walkoffs"
+  },
+  {
+    "name": "Denver Residential (2024)",
+    "type": "Residential Complex",
+    "region": "North America",
+    "final_budget_variance": 0.12,
+    "final_schedule_variance_days": 20,
+    "outcome": "Change order volume from client drove overrun, margins preserved"
+  },
+  {
+    "name": "Madrid Power Station (2023)",
+    "type": "Power Substation",
+    "region": "Europe",
+    "final_budget_variance": 0.25,
+    "final_schedule_variance_days": 35,
+    "outcome": "Quality issues in concrete work required extensive rework"
+  }
+]

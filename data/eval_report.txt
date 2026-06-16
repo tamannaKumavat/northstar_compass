@@ -1,0 +1,31 @@
+============================================================
+PROJECT HEALTH SCORING - EVALUATION REPORT
+Generated: 2026-06-16T00:13:01.682337
+============================================================
+
+OVERALL (30/30 scored)
+  Exact match:         20.0%
+  Within ±1:           60.0%
+  Within ±2:           83.3%
+  Mean Abs Error:      1.40
+  False Positive Rate: 26.7%  (AI says healthy, actually troubled)
+  False Negative Rate: 7.7%  (AI says troubled, actually healthy)
+
+BY REGION
+  North America (n=12): MAE=1.42, ±1=50%, ±2=83%
+  Europe (n=8): MAE=1.75, ±1=50%, ±2=75%
+  Middle East (n=10): MAE=1.10, ±1=80%, ±2=90%
+
+BY CATEGORY (does the AI catch hidden trouble?)
+  healthy (n=10): AI avg=8.7, Truth avg=8.0, MAE=0.90
+  hidden_trouble (n=6): AI avg=6.7, Truth avg=4.5, MAE=2.17
+  troubled_but_explained (n=5): AI avg=4.8, Truth avg=6.6, MAE=1.80
+  clearly_troubled (n=9): AI avg=2.4, Truth avg=3.0, MAE=1.22
+
+BY CONFIDENCE
+  high (n=9): MAE=1.67
+  medium (n=21): MAE=1.29
+
+LATENCY  mean=76.5s  p50=8.1s  p95=19.0s  max=12893.2s
+
+============================================================

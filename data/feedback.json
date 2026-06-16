@@ -1,0 +1,110 @@
+[
+  {
+    "timestamp": "2026-06-14T16:42:59.156097",
+    "project_id": "NIG-NA-024",
+    "ai_score": 4,
+    "user_agrees": true,
+    "user_suggested_score": null,
+    "comment": "",
+    "user_role": "project_manager"
+  },
+  {
+    "timestamp": "2026-06-14T16:42:59.156097",
+    "project_id": "NIG-EU-025",
+    "ai_score": 8,
+    "user_agrees": false,
+    "user_suggested_score": 9,
+    "comment": "Our team has resolved the issue mentioned \u2014 situation has improved",
+    "user_role": "project_manager"
+  },
+  {
+    "timestamp": "2026-06-14T16:42:59.156097",
+    "project_id": "NIG-ME-028",
+    "ai_score": 8,
+    "user_agrees": true,
+    "user_suggested_score": null,
+    "comment": "",
+    "user_role": "project_manager"
+  },
+  {
+    "timestamp": "2026-06-14T16:42:59.156097",
+    "project_id": "NIG-EU-023",
+    "ai_score": 8,
+    "user_agrees": true,
+    "user_suggested_score": null,
+    "comment": "",
+    "user_role": "project_manager"
+  },
+  {
+    "timestamp": "2026-06-14T16:42:59.156097",
+    "project_id": "NIG-NA-008",
+    "ai_score": 3,
+    "user_agrees": true,
+    "user_suggested_score": null,
+    "comment": "",
+    "user_role": "project_manager"
+  },
+  {
+    "timestamp": "2026-06-14T16:42:59.156097",
+    "project_id": "NIG-NA-014",
+    "ai_score": 3,
+    "user_agrees": false,
+    "user_suggested_score": 5,
+    "comment": "Regional context not properly weighted",
+    "user_role": "project_manager"
+  },
+  {
+    "timestamp": "2026-06-14T16:42:59.156097",
+    "project_id": "NIG-ME-012",
+    "ai_score": 2,
+    "user_agrees": true,
+    "user_suggested_score": null,
+    "comment": "",
+    "user_role": "project_manager"
+  },
+  {
+    "timestamp": "2026-06-14T16:42:59.156097",
+    "project_id": "NIG-NA-022",
+    "ai_score": 2,
+    "user_agrees": true,
+    "user_suggested_score": null,
+    "comment": "",
+    "user_role": "project_manager"
+  },
+  {
+    "timestamp": "2026-06-14T16:42:59.156097",
+    "project_id": "NIG-ME-013",
+    "ai_score": 4,
+    "user_agrees": true,
+    "user_suggested_score": null,
+    "comment": "",
+    "user_role": "project_manager"
+  },
+  {
+    "timestamp": "2026-06-14T16:42:59.156097",
+    "project_id": "NIG-ME-001",
+    "ai_score": 4,
+    "user_agrees": true,
+    "user_suggested_score": null,
+    "comment": "",
+    "user_role": "project_manager"
+  },
+  {
+    "timestamp": "2026-06-14T16:42:59.156097",
+    "project_id": "NIG-NA-004",
+    "ai_score": 4,
+    "user_agrees": true,
+    "user_suggested_score": null,
+    "comment": "",
+    "user_role": "project_manager"
+  },
+  {
+    "timestamp": "2026-06-14T16:42:59.156097",
+    "project_id": "NIG-EU-017",
+    "ai_score": 7,
+    "user_agrees": false,
+    "user_suggested_score": 5,
+    "comment": "Score doesn't account for the approved scope change",
+    "user_role": "project_manager"
+  }
+]

@@ -1,0 +1,140 @@
+============================================================
+DATA CLEANING REPORT
+Generated: 2026-06-16T10:23:11.117913
+============================================================
+
+INPUT / OUTPUT
+  Raw records:          33
+  Accepted (cleaned):   30
+  Dropped:              3
+  Projects with issues: 27
+  Total issues found:   61
+
+ISSUES BY TYPE
+  normalized                          29
+  missing                             25
+  out_of_range                        7
+
+PER-PROJECT AUDIT (issues only)
+
+  NIG-NA-016
+    [normalized] region: 'N. America' -> 'North America' (normalized)
+    [normalized] budget_local: 'USD 93,700,000' -> '93700000.0' (normalized)
+    [normalized] actual_spend_local: 'USD 40,690,000' -> '40690000.0' (normalized)
+    [missing] budget_forecast_local: 'None' -> 'None' (flagged)
+    [normalized] schedule_planned_end: '06/02/2027' -> '2027-02-06' (normalized)
+    [missing] safety_incidents_this_quarter: 'None' -> '0' (imputed_zero)
+
+  NIG-ME-005
+    [out_of_range] historical_scores: '0' -> 'None' (dropped_value)
+    [out_of_range] historical_scores: '15' -> 'None' (dropped_value)
+
+  NIG-NA-029
+    [missing] pm_status_narrative: 'None' -> '[No narrative provided]' (flagged)
+
+  NIG-EU-017
+    [missing] rfi_avg_response_days: 'None' -> '4' (imputed_benchmark)
+
+  NIG-EU-014
+    [missing] actual_spend_local: 'None' -> 'None' (flagged)
+
+  NIG-NA-012
+    [normalized] budget_local: 'USD 305,000,000' -> '305000000.0' (normalized)
+    [normalized] schedule_planned_end: 'Sep 25 2027' -> '2027-09-25' (normalized)
+
+  NIG-ME-019
+    [missing] pm_status_narrative: 'None' -> '[No narrative provided]' (flagged)
+
+  NIG-NA-013
+    [normalized] budget_local: 'USD 68,100,000' -> '68100000.0' (normalized)
+    [missing] days_since_last_update: 'None' -> '99' (imputed_stale)
+
+  NIG-EU-018
+    [normalized] region: 'europe' -> 'Europe' (normalized)
+    [normalized] budget_local: 'EUR 301,300,000' -> '301300000.0' (normalized)
+    [missing] actual_spend_local: 'None' -> 'None' (flagged)
+    [missing] resource_actual_headcount: 'None' -> 'None' (flagged)
+
+  NIG-NA-028
+    [missing] days_since_last_update: 'None' -> '99' (imputed_stale)
+
+  NIG-EU-003
+    [missing] pm_status_narrative: 'None' -> '[No narrative provided]' (flagged)
+    [missing] days_since_last_update: 'None' -> '99' (imputed_stale)
+    [out_of_range] historical_scores: '0' -> 'None' (dropped_value)
+    [out_of_range] historical_scores: '0' -> 'None' (dropped_value)
+
+  NIG-EU-021
+    [normalized] actual_spend_local: 'EUR 146,600,000' -> '146600000.0' (normalized)
+
+  NIG-ME-020
+    [normalized] region: 'middle_east' -> 'Middle East' (normalized)
+    [missing] rfi_avg_response_days: 'None' -> '7' (imputed_benchmark)
+    [out_of_range] historical_scores: '11' -> 'None' (dropped_value)
+    [out_of_range] historical_scores: '11' -> 'None' (dropped_value)
+
+  NIG-ME-026
+    [missing] resource_actual_headcount: 'None' -> 'None' (flagged)
+
+  NIG-NA-009
+    [normalized] region: 'NA' -> 'North America' (normalized)
+    [out_of_range] schedule_variance_days: '-999' -> 'None' (flagged)
+
+  NIG-NA-015
+    [normalized] actual_spend_local: 'USD 207,330,000' -> '207330000.0' (normalized)
+    [normalized] schedule_planned_end: 'Dec 15 2027' -> '2027-12-15' (normalized)
+
+  NIG-EU-007
+    [normalized] region: 'europe' -> 'Europe' (normalized)
+    [normalized] actual_spend_local: 'EUR 248,380,000' -> '248380000.0' (normalized)
+    [normalized] schedule_planned_end: '05-07-2027' -> '2027-05-07' (normalized)
+    [missing] safety_incidents_this_quarter: 'None' -> '0' (imputed_zero)
+    [missing] pm_status_narrative: 'None' -> '[No narrative provided]' (flagged)
+
+  NIG-NA-004
+    [missing] budget_forecast_local: 'None' -> 'None' (flagged)
+
+  NIG-ME-011
+    [normalized] budget_local: 'SAR 355,000,000' -> '355000000.0' (normalized)
+    [normalized] schedule_planned_end: '14/05/2027' -> '2027-05-14' (normalized)
+    [missing] rfi_avg_response_days: 'None' -> '7' (imputed_benchmark)
+
+  NIG-ME-008
+    [normalized] schedule_planned_end: '02/08/2026' -> '2026-08-02' (normalized)
+
+  NIG-NA-006
+    [normalized] budget_local: 'USD 177,000,000' -> '177000000.0' (normalized)
+    [missing] resource_actual_headcount: 'None' -> 'None' (flagged)
+
+  NIG-EU-023
+    [normalized] region: 'EMEA' -> 'Europe' (normalized)
+    [normalized] budget_local: 'EUR 98,000,000' -> '98000000.0' (normalized)
+    [normalized] schedule_planned_end: 'Sep 23 2027' -> '2027-09-23' (normalized)
+    [missing] resource_actual_headcount: 'None' -> 'None' (flagged)
+
+  NIG-NA-010
+    [normalized] budget_local: 'USD 228,800,000' -> '228800000.0' (normalized)
+
+  NIG-ME-001
+    [normalized] actual_spend_local: 'SAR 109,070,000' -> '109070000.0' (normalized)
+
+  NIG-ME-027
+    [normalized] budget_local: 'SAR 347,700,000' -> '347700000.0' (normalized)
+    [missing] rfi_avg_response_days: 'None' -> '7' (imputed_benchmark)
+    [missing] resource_actual_headcount: 'None' -> 'None' (flagged)
+
+  NIG-ME-024
+    [normalized] budget_local: 'SAR 484,800,000' -> '484800000.0' (normalized)
+
+  NIG-NA-025
+    [normalized] region: 'NA' -> 'North America' (normalized)
+    [missing] actual_spend_local: 'None' -> 'None' (flagged)
+    [missing] budget_forecast_local: 'None' -> 'None' (flagged)
+    [missing] days_since_last_update: 'None' -> '99' (imputed_stale)
+
+DROPPED RECORDS
+  NIG-NA-016 - duplicate
+  NIG-ME-005 - duplicate
+  NIG-NA-029 - duplicate
+
+============================================================
